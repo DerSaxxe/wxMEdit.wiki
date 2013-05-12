@@ -1,0 +1,18 @@
+[English](/hltj/wxMEdit/wiki)
+* wxMEdit 是一个用 C++、wxWidgets 实现的跨平台的文本/十六进制编辑器。
+* wxMEdit 已停止开发的 [MadEdit](http://sourceforge.net/projects/madedit/) 的一个 fork。
+* wxMEdit 可进行文本编辑/列编辑/十六进制编辑。另外支持实用功能如：如法高亮、自动换行、编码识别和转换（UTF-8/16/32、GBK、Big5……）及字数统计等。
+* 本项目旨在提供一个持续维护、有 bug 修复、功能改善及重构的文本/十六进制编辑器。
+
+## 功能特性
+* wxMEdit 支持 MS-Windows、Linux、FreeBSD 平台。
+* 文本编辑、列编辑、十六进制编辑。
+* 十六进制模式下，wxMEdit 可以打开最大 32GB（INT_MAX*16）的大文件。
+* 可以像浏览器一样运行时改变编码。
+* 支持多种编码如 Unicode（UTF-8、大/小端次序的 UTF-16/32）、GBK、Big5、Shift-JIS 等。
+* 支持 non-BMP Unicode 字符，如 Ext-B 汉字、苗文、数学用字母、音乐符号、Emoji 等。
+* 如果当前编码不支持输入的字符，该字符会转为 Unicode 码值 U+XXXX / U+XXXXXXXX。
+* 正则表达式查找/替换（通过 Boost.Xpressive 实现）。
+* 单个实例打开多个文件。
+* 多种语言的语法高亮，如 awk、C/C++、CSS、diff/patch、D、DOS 批处理、Flash ActionScript、HTML、Java、JavaScript、JSP、Lua、Pascal、PHP、Perl、Python、Ruby、UNIX Shell 脚本、x86 汇编、XML、Fortran、TeX/LaTeX、Squirrel、C#、Visual Basic、ASP(VBScript)、SQL、Verilog、HDL。
+* Windows 下可以查看 ASCII-Art 文件。
