@@ -1,1 +1,19 @@
-Welcome to the wxMEdit wiki!
+### [中文（简）](/hltj/wxMEdit/wiki/wxMEdit%E4%B8%AD%E6%96%87%EF%BC%88%E7%AE%80%EF%BC%89)
+## wxMEdit
+* wxMEdit is a cross-platform Text/Hex Editor written in C++ & wxWidgets.
+* wxMEdit is a fork of [MadEdit](http://sourceforge.net/projects/madedit/) which has been discontinued.
+* wxMEdit can edit files in Text/Column/Hex modes, and supports many useful functions, e.g. SyntaxHighlightings, WordWrap, Encodings (UTF8/16/32,Big5,GBK...) and WordCount. 
+* The purpose of this project is to provide a continually maintained text/hex editor with bug fixes, improvements and refactor.
+
+## Features
+* wxMEdit can run under MS-Windows, Linux and FreeBSD platforms.
+* Edits files in Text, Column and Hex modes.
+* In Hex-Mode, wxMEdit can open large files which size is up to 32GB (INT_MAX*16).
+* Users can change the encoding of files at runtime like Web-Browsers.
+* Supports many encodings, e.g. Unicode(UTF-8, UTF-16/32 with Little or Big Endian), GBK, Big5 and Shift-JIS etc.
+* Supports non-BMP Unicode Characters Such as CJK Ext-B, Miao Letters, Mathematical Alphanumeric Symbols, Musical Symbols, Emoji, etc.
+* If users input a character that is not supported by current encoding, this character will be converted to Unicode code point U+XXXX / U+XXXXXXXX.
+* Regular Expression search & replace (by using Boost.Xpressive).
+* Opens multiple files on single instance.
+* Supports syntax-highlighting of many programming languages, e.g. awk, C/C++, CSS, diff/patch, D, DOS Batch Script, Flash ActionScript, HTML, Java, JavaScript, JSP, Lua, Pascal, PHP, Perl, Python, Ruby, UNIX Shell Script, x86 Assembly, XML, Fortran, TeX/LaTeX, Squirrel, C#, Visual Basic, ASP(VBScript), SQL, Verilog, VHDL.
+* wxMEdit can view ASCII-Art files under Win32 platform.
