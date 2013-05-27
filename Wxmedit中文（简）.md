@@ -11,7 +11,7 @@
 * 可以像浏览器一样运行时改变编码。
 * 支持多种编码如 Unicode（UTF-8、大/小端次序的 UTF-16/32）、GBK、Big5、Shift-JIS 等。
 * 支持 non-BMP Unicode 字符，如 Ext-B 汉字、苗文、数学用字母、音乐符号、Emoji 等。
-* 如果当前编码不支持输入的字符，该字符会转为 Unicode 码值 U+XXXX / U+XXXXXXXX。
+* 如果当前编码不支持输入的字符，该字符会转为 Unicode 转义格式（目前只支持 Unicode 码值格式）。
 * 正则表达式查找/替换（通过 Boost.Xpressive 实现）。
 * 单个实例打开多个文件。
 * 多种语言的语法高亮，如 awk、C/C++、CSS、diff/patch、D、DOS 批处理、Flash ActionScript、HTML、Java、JavaScript、JSP、Lua、Pascal、PHP、Perl、Python、Ruby、UNIX Shell 脚本、x86 汇编、XML、Fortran、TeX/LaTeX、Squirrel、C#、Visual Basic、ASP(VBScript)、SQL、Verilog、HDL。
