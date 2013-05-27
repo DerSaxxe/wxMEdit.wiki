@@ -12,7 +12,7 @@
 * Users can change the encoding of files at runtime like Web-Browsers.
 * Supports many encodings, e.g. Unicode(UTF-8, UTF-16/32 with Little or Big Endian), GBK, Big5 and Shift-JIS etc.
 * Supports non-BMP Unicode Characters Such as CJK Ext-B, Miao Letters, Mathematical Alphanumeric Symbols, Musical Symbols, Emoji, etc.
-* If users input a character that is not supported by current encoding, this character will be converted to Unicode escape (only code point format currently).
+* If users input a character that is not supported by current encoding, this character will be converted to Unicode escape format (only code point format supported currently).
 * Regular Expression search & replace (by using Boost.Xpressive).
 * Opens multiple files on single instance.
 * Supports syntax-highlighting of many programming languages, e.g. awk, C/C++, CSS, diff/patch, D, DOS Batch Script, Flash ActionScript, HTML, Java, JavaScript, JSP, Lua, Pascal, PHP, Perl, Python, Ruby, UNIX Shell Script, x86 Assembly, XML, Fortran, TeX/LaTeX, Squirrel, C#, Visual Basic, ASP(VBScript), SQL, Verilog, VHDL.
