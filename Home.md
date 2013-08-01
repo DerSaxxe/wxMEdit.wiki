@@ -10,7 +10,7 @@
 * Edits files in Text, Column and Hex modes.
 * In Hex-Mode, wxMEdit can open large files which size is up to 32GB (INT_MAX*16).
 * Users can change the encoding of files at runtime like Web-Browsers.
-* Supports many encodings, e.g. Unicode(UTF-8, UTF-16/32 with Little or Big Endian), ISO-8859-1~15, Windows-1250~1257, GBK, Big5 and Windows-31J etc.
+* Supports many encodings, e.g. Unicode(UTF-8, UTF-16/32 with Little or Big Endian), ISO-8859-1~15, Windows-1250~1257, KOI8-R/U, GBK, Big5 and Windows-31J etc.
 * Supports non-BMP Unicode Characters Such as CJK Ext-B/C/D, Miao Letters, Mathematical Alphanumeric Symbols, Musical Symbols, Emoji, etc.
 * If users input a character that is not supported by current encoding, this character will be converted to Unicode escape format (only code point format supported currently).
 * Regular Expression search & replace (by using Boost.Xpressive).
