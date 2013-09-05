@@ -9,7 +9,7 @@
 * 文本编辑、列编辑、十六进制编辑。
 * 十六进制模式下，wxMEdit 可以打开最大 32GB（INT_MAX*16）的大文件。
 * 可以像浏览器一样运行时改变编码。
-* 支持多种编码如 Unicode（UTF-8、大/小端次序的 UTF-16/32）、ISO-8859-1~15、Windows-1250~1257、KOI8-R/U、GBK、Big5、Windows-31J 等。
+* 支持多种编码如 Unicode（UTF-8、大/小端次序的 UTF-16/32）、ISO-8859-1～16、Windows-1250～1258、KOI8-R/U、GBK、Big5、Windows-31J 等。
 * 支持 non-BMP Unicode 字符，如 Ext-B/C/D 汉字、苗文、数学用字母、音乐符号、Emoji 等。
 * 如果当前编码不支持输入的字符，该字符会转为 Unicode 转义格式（目前只支持 Unicode 码值格式）。
 * 正则表达式查找/替换（通过 Boost.Xpressive 实现）。
