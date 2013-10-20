@@ -15,4 +15,4 @@
 * 正则表达式查找/替换（通过 Boost.Xpressive 实现）。
 * 单个实例打开多个文件。
 * 多种语言的语法高亮，如 awk、C/C++、CSS、diff/patch、D、DOS 批处理、Flash ActionScript、HTML、Java、JavaScript、JSP、Lua、Pascal、PHP、Perl、Python、Ruby、UNIX Shell 脚本、x86 汇编、XML、Fortran、TeX/LaTeX、Squirrel、C#、Visual Basic、ASP(VBScript)、SQL、Verilog、HDL。
-* Windows 下可以查看 ASCII-Art 文件。
+* wxMEdit 可以查看 ASCII-Art 文件如果有合适的等宽字体，如 Windows/Mac OS X 的 Courier New，Mac OS X 的 Andale Mono、Courier、Menlo、Monaco，类 Unix 系统的 Console 和 Fixed，DejaVu Sans Mono、Free Mono、Liberation Mono 等等。
