@@ -16,4 +16,4 @@
 * Regular Expression search & replace (by using Boost.Xpressive).
 * Opens multiple files on single instance.
 * Supports syntax-highlighting of many programming languages, e.g. awk, C/C++, CSS, diff/patch, D, DOS Batch Script, Flash ActionScript, HTML, Java, JavaScript, JSP, Lua, Pascal, PHP, Perl, Python, Ruby, UNIX Shell Script, x86 Assembly, XML, Fortran, TeX/LaTeX, Squirrel, C#, Visual Basic, ASP(VBScript), SQL, Verilog, VHDL.
-* wxMEdit can view ASCII-Art files under Win32 platform.
+* wxMEdit can view ASCII-Art files with appropriate monospace font e.g. Courier New under Windows/Mac OS X, Andale Mono, Courier, Menlo, Monaco under Mac OS X, Console and Fixed on Unix like OS, DejaVu Sans Mono, Free Mono, Liberation Mono, etc.
