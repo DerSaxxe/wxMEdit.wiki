@@ -6,7 +6,7 @@
 * The purpose of this project is to provide a continually maintained text/hex editor with bug fixes, improvements and refactor.
 
 ## Features
-* wxMEdit can run under MS-Windows, Linux and FreeBSD platforms.
+* wxMEdit can run under MS-Windows, Linux, FreeBSD and Mac OS X platforms.
 * Edits files in Text, Column and Hex modes.
 * In Hex-Mode, wxMEdit can open large files which size is up to 32GB (INT_MAX*16).
 * Users can change the encoding of files at runtime like Web-Browsers.
