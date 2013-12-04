@@ -5,7 +5,7 @@
 * 本项目旨在提供一个持续维护、有 bug 修复、功能改善及重构的文本/十六进制编辑器。
 
 ## 功能特性
-* wxMEdit 支持 MS-Windows、Linux、FreeBSD 平台。
+* wxMEdit 支持 MS-Windows、Linux、FreeBSD、Mac OS X 平台。
 * 文本编辑、列编辑、十六进制编辑。
 * 十六进制模式下，wxMEdit 可以打开最大 32GB（INT_MAX*16）的大文件。
 * 可以像浏览器一样运行时改变编码。
