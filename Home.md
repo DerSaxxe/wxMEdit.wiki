@@ -9,12 +9,13 @@
 * Improved encoding support.
   * Added new encodings: ISO-8859-16, Windows-1258, CP850, CP852, CP855, CP866, KOI-R, KOI-U, GB18030.
 * Improved Mac OS X support.
-* Improved encoding detection support.
+* Improved encoding detection result.
 * Redesigned dialogs with Code::Block wxSmith.
 * Updated translations.
   * Added Spanish translation.
 * Fixed many crashes and other bugs.
 * Improved build and packaging configurations.
+
 See [ChangeLog](/hltj/wxMEdit/blob/master/ChangeLog) for more changes.
 
 ## Features
