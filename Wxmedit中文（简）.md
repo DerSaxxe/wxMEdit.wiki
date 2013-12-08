@@ -4,6 +4,19 @@
 * wxMEdit 可进行文本编辑/列编辑/十六进制编辑。另外支持实用功能如：如法高亮、自动换行、编码识别和转换（UTF-8/16/32、ISO-8859-x、CP125x、KOI8、GB18030、Big5……）及字数统计等。
 * 本项目旨在提供一个持续维护、有 bug 修复、功能改善及重构的文本/十六进制编辑器。
 
+## 相对 MadEdit 0.2.9 主要改动
+* 改进编码支持。
+  * 新增编码：ISO-8859-16、Windows-1258、CP850、CP852、CP855、CP866、KOI-R、KOI-U、GB18030。
+* 改进 Mac OS X 支持。
+* 改善编码识别效果。
+* 用 Code::Block wxSmith 重新设计对话框。
+* 更新翻译。
+  * 新增西班牙文翻译。
+* 修正一些崩溃及其他问题。
+* 改进构建及打包配置。
+
+更多改动参见 [改动记录](/hltj/wxMEdit/blob/master/ChangeLog)。
+
 ## 功能特性
 * wxMEdit 支持 MS-Windows、Linux、FreeBSD、Mac OS X 平台。
 * 文本编辑、列编辑、十六进制编辑。
