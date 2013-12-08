@@ -5,7 +5,7 @@
 * wxMEdit can edit files in Text/Column/Hex modes, and supports many useful functions, e.g. SyntaxHighlightings, WordWrap, Encodings (UTF8/16/32,ISO-8859-x,CP125x,KOI8,Big5,GB18030...) and WordCount. 
 * The purpose of this project is to provide a continually maintained text/hex editor with bug fixes, improvements and refactor.
 
-## Mainly Changes from MadEdit 0.2.9 ==
+## Mainly Changes from MadEdit 0.2.9
 * Improved encoding support.
   * Added new encodings: ISO-8859-16, Windows-1258, CP850, CP852, CP855, CP866, KOI-R, KOI-U, GB18030.
 * Improved Mac OS X support.
