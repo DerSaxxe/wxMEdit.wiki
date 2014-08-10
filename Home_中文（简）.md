@@ -1,4 +1,5 @@
-[English](/hltj/wxMEdit/wiki)
+**[English](/hltj/wxMEdit/wiki)**
+## wxMEdit
   * wxMEdit 是一个用 C++、wxWidgets 实现的跨平台的文本/十六进制编辑器。
   * wxMEdit 是已停止开发的 [MadEdit](http://sourceforge.net/projects/madedit/) 的一个 fork。
   * wxMEdit 可进行文本编辑/列编辑/十六进制编辑。另外支持实用功能如：如书签、语法高亮、自动换行、编码识别和转换（UTF-8/16/32、ISO-8859-x、CP125x、KOI8、GB18030、Big5……）、字数统计及自动更新等。
