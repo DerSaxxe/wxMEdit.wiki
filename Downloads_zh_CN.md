@@ -1,4 +1,4 @@
-**[English](/hltj/wxMEdit/wiki/Downloads)**
+**[English](Downloads)**
 # 下载
 ## 预发布版
 **最新的预发布版：2.9.7.2。**
