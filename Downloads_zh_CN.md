@@ -107,5 +107,5 @@
 
 更多改动参见[改动记录](https://github.com/hltj/wxMEdit/blob/master/ChangeLog)。
 
-## Other Downloads
-More releases and other files at [SourceForge](http://sourceforge.net/projects/wxmedit/files/).
+## 更多下载
+更多版本及其他文件可在 [SourceForge](http://sourceforge.net/projects/wxmedit/files/) 下载。
