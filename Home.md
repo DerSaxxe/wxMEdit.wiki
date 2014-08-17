@@ -1,4 +1,4 @@
-**[简体中文](/hltj/wxMEdit/wiki/Home_zh_CN)**
+**[简体中文](Home_zh_CN)**
 ## wxMEdit
   * wxMEdit is a cross-platform Text/Hex Editor written in C++ & wxWidgets.
   * wxMEdit is a fork of [MadEdit](http://sourceforge.net/projects/madedit/) which has been discontinued.
