@@ -1,4 +1,4 @@
-**[简体中文](/hltj/wxMEdit/wiki/Downloads_zh_CN)**
+**[简体中文](Downloads_zh_CN)**
 # Downloads
 ## Prerelease
 **The lastest prerelease is: 2.9.7.2 .**
