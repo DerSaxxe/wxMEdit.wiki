@@ -62,7 +62,7 @@ wxMEdit for RHEL 5 / CentOS 5 depend on libicu-4.2.1 and libicu-devel-4.2.1. Rem
   7. other minor changes and bug fixes.
 
 ### 2.9.7
-  1.  added new encoding "CP437 for ASCII-Art" to support ASCII-Art better.
+  1.  added new encoding "CP437 Variant for ASCII-Art" to support ASCII-Art better.
   2.  added automatically checking for updates.
   3.  added bookmark support `[` mainly by Gospodin Gyurov (aka Gogo) <ggurov@yahoo.com> `]`.
   4.  added new commands: delete previous/next word (by Gogo).
@@ -84,7 +84,7 @@ wxMEdit for RHEL 5 / CentOS 5 depend on libicu-4.2.1 and libicu-devel-4.2.1. Rem
   20. fixed always not wrap around when replacing.
   21. fixed that the files "a b" and "aÀb" cannot be opened simultaneously under Windows Chinese Edition.
   22. fixed assertion failed with debug version of MadEdit/wxMEdit when mouse capture lost.
-  23. fixed incorrect behavior when switch out from wxMEdit/MadEit on selecting text.
+  23. fixed incorrect behavior when switch out from wxMEdit/MadEdit on selecting text.
   24. fixed incorrect behavior when update an opened file and then click the editing area.
   25. updated Simplified Chinese, Japanese, Spanish translations.
   26. other minor changes and bug fixes.
