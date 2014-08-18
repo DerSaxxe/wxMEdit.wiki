@@ -13,7 +13,7 @@
   * 新增 FreeBASIC 语法支持。
   * 改进查找/替换支持。
   * 改进编码支持。
-    * 新增编码：ISO-8859-16、Windows-1258、CP850、CP852、CP855、CP866、KOI-R、KOI-U、GB18030、用于 ASCII 艺术的 CP437 变体。
+    * 新增编码：ISO-8859-16、Windows-1258、CP850、CP852、CP855、CP866、KOI8-R、KOI8-U、GB18030、用于 ASCII 艺术的 CP437 变体。
     * 新增编码分组功能。
   * 改进 Mac OS X 支持。
   * 改进 Windows 系统集成。
