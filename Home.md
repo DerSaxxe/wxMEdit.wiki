@@ -12,7 +12,7 @@
   * Added selecting a line by triple click.
   * Added FreeBASIC syntax file.
   * Improved encoding support.
-    * Added new encodings: ISO-8859-16, Windows-1258, CP850, CP852, CP855, CP866, KOI-R, KOI-U, GB18030, CP437 Variant for ASCII-Art.
+    * Added new encodings: ISO-8859-16, Windows-1258, CP850, CP852, CP855, CP866, KOI8-R, KOI8-U, GB18030, CP437 Variant for ASCII-Art.
     * Added grouping of encodings.
   * Improved Mac OS X support.
   * Improved system integration under Windows.
