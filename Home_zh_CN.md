@@ -18,7 +18,7 @@
   * 改进 Mac OS X 支持。
   * 改进 Windows 系统集成。
   * 改善编码识别效果。
-  * 用 Code::Block wxSmith 重新设计对话框。
+  * 用 Code::Blocks wxSmith 重新设计对话框。
   * 更新翻译。
     * 新增西班牙文翻译。
     * 新增俄文翻译。
