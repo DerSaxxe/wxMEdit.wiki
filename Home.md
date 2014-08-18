@@ -17,7 +17,7 @@
   * Improved Mac OS X support.
   * Improved system integration under Windows.
   * Improved encoding detection result.
-  * Redesigned dialogs with Code::Block wxSmith.
+  * Redesigned dialogs with Code::Blocks wxSmith.
   * Updated translations.
     * Added Spanish translation.
     * Added Russian translation.
