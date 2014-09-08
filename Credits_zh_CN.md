@@ -1,4 +1,4 @@
-**[English](Credits) [正體中文](Credits_zh_TW)**
+**[English](Credits) [正體中文](Credits_zh_TW) [日本語](Credits_ja_JP)**
 
 |                   |                            |
 |-------------------|----------------------------|
