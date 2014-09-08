@@ -1,0 +1,18 @@
+**[English](Credits)**
+
+|                   |                            |
+|-------------------|----------------------------|
+| JiaYanwei         | wxMEdit 当前维护人         |
+| Alston Chen       | MadEdit 创始人             |
+| Tilt              | 日文翻译                   |
+| Carlos Sánchez    | 西班牙文翻译               |
+| Denir Li          | 繁体中文翻译               |
+| Vincent_TW        | 繁体中文翻译               |
+| Shamil Bikineyev  | 俄文翻译                   |
+| hobbyscripter     | wxMEdit/MadEdit 补丁提交者 |
+| Huaren Zhong      | wxMEdit/MadEdit 补丁提交者 |
+| Gospodin Gyurov   | wxMEdit/MadEdit 补丁提交者 |
+| cfreeer           | wxMEdit/MadEdit 补丁提交者 |
+| Nagy Gabor        | wxMEdit/MadEdit 补丁提交者 |
+| codestation       | AUR 包 wxmedit 创建者      |
+| Michał Ziąbkowski | Gentoo 包 wxmedit 创建者   |
