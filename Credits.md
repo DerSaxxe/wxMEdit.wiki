@@ -1,0 +1,17 @@
+|                   |                                     |
+|-------------------|-------------------------------------|
+| JiaYanwei         | Current maintainer of wxMEdit       |
+| Alston Chen       | Creator of MadEdit                  |
+| Tilt              | Translator for Japanese             | 
+| Carlos Sánchez    | Translator for Spanish              | 
+| Denir Li          | Translator for Traditional Chinese  |
+| Vincent_TW        | Translator for Traditional Chinese  |
+| Shamil Bikineyev  | Translator for Russian              |
+| hobbyscripter     | Patch submitter for wxMEdit/MadEdit |
+| Huaren Zhong      | Patch submitter for wxMEdit/MadEdit |
+| Gospodin Gyurov   | Patch submitter for wxMEdit/MadEdit |
+| cfreeer           | Patch submitter for wxMEdit/MadEdit |
+| Nagy Gabor        | Patch submitter for wxMEdit/MadEdit |
+| codestation       | Creator of wxmedit package in AUR   |
+| Michał Ziąbkowski | Creator of Gentoo package wxmedit   |
+
