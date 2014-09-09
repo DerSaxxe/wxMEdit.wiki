@@ -1,0 +1,18 @@
+**[English](Credits) [简体中文](Credits_zh_CN) [正體中文](Credits_zh_TW) [日本語](Credits_ja_JP)**
+
+|                   |                                            |
+|-------------------|--------------------------------------------|
+| JiaYanwei         | Mantenedor actual de wxMEdit               |
+| Alston Chen       | Creador de MadEdit                         |
+| Tilt              | Traducción al japonés                      |
+| Carlos Sánchez    | Traducción al Español                      |
+| Denir Li          | Traducción al Chino Tradicional            |
+| Vincent_TW        | Traducción al Chino Tradicional            |
+| Shamil Bikineyev  | Traducción al Ruso                         |
+| hobbyscripter     | Presentador de parche para wxMEdit/MadEdit |
+| Huaren Zhong      | Presentador de parche para wxMEdit/MadEdit |
+| Gospodin Gyurov   | Presentador de parche para wxMEdit/MadEdit |
+| cfreeer           | Presentador de parche para wxMEdit/MadEdit |
+| Nagy Gabor        | Presentador de parche para wxMEdit/MadEdit |
+| codestation       | Creador del paquete wxmedit en AUR         |
+| Michał Ziąbkowski | Creador del paquete wxmedit en Gentoo      |
