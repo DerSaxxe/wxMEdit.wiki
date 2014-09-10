@@ -2,7 +2,8 @@
 ## wxMEdit
   * wxMEdit is a cross-platform Text/Hex Editor written in C++ & wxWidgets.
   * wxMEdit is an improved version of [MadEdit](http://sourceforge.net/projects/madedit/) which has been discontinued.
-  * wxMEdit can edit files in Text/Column/Hex modes, and supports many useful functions, e.g. Bookmark, SyntaxHighlightings, WordWrap, Encodings (UTF8/16/32, ISO-8859-x, CP125x, KOI8, GB18030, Big5, ...), WordCount and Updates checking. 
+  * wxMEdit can edit files in Text/Column/Hex modes, and supports many useful functions, e.g. Bookmark, SyntaxHighlightings, Encodings, WordWrap, WordCount and Updates checking. 
+  * wxMEdit support common encodings (UTF8/16/32, ISO-8859-x, CP125x, KOI8, GB18030, Big5, ...) not only in Text/Column modes but also in Hex mode.
   * The purpose of this project is to provide a continually maintained text/hex editor with bug fixes, improvements and refactor.
 
 ## Mainly Changes from MadEdit 0.2.9
