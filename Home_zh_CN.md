@@ -35,10 +35,20 @@
   * 文本编辑、列编辑、十六进制编辑。
   * 十六进制模式下，wxMEdit 可以打开最大 32GB（INT_MAX*16）的大文件。
   * 可以像浏览器一样运行时改变编码。
-  * 支持多种编码如 Unicode（UTF-8、大/小端次序的 UTF-16/32）、ISO-8859-1～16、Windows-1250～1258、KOI8-R/U、GB18030、Big5、Windows-31J 等。
+  * 支持多种编码如：
+    * Unicode（UTF-8、大/小端次序的 UTF-16/32）；
+    * ISO-8859-1～16、Windows-1250～1258；
+    * KOI8-R/U；
+    * MS936(GBK\*)、GB18030、MS950(Big5\*)、Windows-31J(Shift-JIS\*)；
+    * 等等。
   * 支持 non-BMP Unicode 字符，如 Ext-B/C/D 汉字、苗文、数学用字母、音乐符号、Emoji 等。
   * 如果当前编码不支持输入的字符，该字符会转为 Unicode 转义格式（目前只支持 Unicode 码值格式）。
-  * 正则表达式查找/替换（通过 Boost.Xpressive 实现）。
+  * 正则表达式查找/替换。
   * 单个实例打开多个文件。
-  * 多种语言的语法高亮，如 awk、C/C++、CSS、diff/patch、D、DOS 批处理、Flash ActionScript、HTML、Java、JavaScript、JSP、Lua、Pascal、PHP、Perl、Python、Ruby、UNIX Shell 脚本、x86 汇编、XML、Fortran、TeX/LaTeX、Squirrel、C#、Visual Basic、ASP(VBScript)、SQL、Verilog、HDL、FreeBASIC。
-  * wxMEdit 可以查看 ASCII-Art 文件如果有合适的等宽字体，如 Windows/Mac OS X 的 Courier New，Mac OS X 的 Andale Mono、Courier、Menlo、Monaco，类 Unix 系统的 Console 和 Fixed，DejaVu Sans Mono、Free Mono、Liberation Mono 等等。
+  * 多种语言的语法高亮，如：
+    * awk、C/C++、CSS、diff/patch、D、DOS 批处理、Flash ActionScript、HTML、Java、JavaScript、JSP、Lua、Pascal、PHP、Perl、Python、Ruby、UNIX Shell 脚本、x86 汇编、XML、Fortran、TeX/LaTeX、Squirrel、C#、Visual Basic、ASP(VBScript)、SQL、Verilog、HDL、FreeBASIC。
+  * wxMEdit 可以查看 ASCII-Art 文件如果有合适的等宽字体如：
+    * Windows/Mac OS X 的 Courier New；
+    * Mac OS X 的 Andale Mono、Courier、Menlo、Monaco；
+    * 类 Unix 系统的 Console 和 Fixed；
+    * DejaVu Sans Mono、Free Mono、Liberation Mono 等等。
