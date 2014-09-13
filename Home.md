@@ -12,12 +12,16 @@
   * Added purging histories support.
   * Added selecting a line by triple click.
   * Added FreeBASIC syntax file.
-  * Improved encoding support.
-    * Added new encodings: ISO-8859-16, Windows-1258, KOI8-R, KOI8-U, GB18030, CP850, CP852, CP855, CP866, CP437 Variant for ASCII-Art.
-    * Added grouping of encodings.
+  * Added an option to place configuration files into %APPDATA% directory under Windows.
   * Improved Mac OS X support.
   * Improved system integration under Windows.
   * Improved encoding detection result.
+  * Improved Hex editing support.
+    * Added more choices for data format copying/pasting in Hex Area.
+    * Added new feature: Paste with Overwriting in Hex Area.
+  * Improved encoding support.
+    * Added grouping of encodings.
+    * Added new encodings: ISO-8859-16, Windows-1258, KOI8-R, KOI8-U, GB18030, CP850, CP852, CP855, CP866, CP437 Variant for ASCII-Art.
   * Redesigned dialogs with Code::Blocks wxSmith.
   * Updated translations.
     * Added Spanish translation.
