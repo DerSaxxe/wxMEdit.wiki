@@ -13,6 +13,7 @@
   * Added selecting a line by triple click.
   * Added FreeBASIC syntax file.
   * Added an option to place configuration files into %APPDATA% directory under Windows.
+  * Improved support for "Find & Replace".
   * Improved Mac OS X support.
   * Improved system integration under Windows.
   * Improved encoding detection result.
