@@ -1,4 +1,4 @@
-**[English](/hltj/wxMEdit/wiki)**
+**[English](/hltj/wxMEdit/wiki) [日本語](Home_ja_JP)**
 ## wxMEdit
   * wxMEdit 是一个用 C++、wxWidgets 实现的跨平台的文本/十六进制编辑器。
   * wxMEdit 是已停止开发的 [MadEdit](http://sourceforge.net/projects/madedit/) 的改进版。
