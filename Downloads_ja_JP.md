@@ -1,4 +1,4 @@
-**[简体中文](Downloads_zh_CN) [English](Downloads) [Español](Downloads_es)**
+**[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [English](Downloads) [Español](Downloads_es)**
 # ダウンロード
 ## プレリリース
 **最新のプレリリース: 2.9.7.2 .**

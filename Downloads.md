@@ -1,4 +1,4 @@
-**[简体中文](Downloads_zh_CN) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
+**[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
 # Downloads
 ## Prerelease
 **The lastest prerelease is: 2.9.7.2 .**
