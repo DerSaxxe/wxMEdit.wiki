@@ -64,25 +64,25 @@
 ### 2.9.7
   1.  添加新编码“用于 ASCII 艺术的 CP437 变体”以更好支持 ASCII 艺术。
   2.  添加自动更新检测功能。
-  3.  添加书签功能［主要由 Gospodin Gyurov（即 Gogo） <ggurov@yahoo.com> 开发］。
+  3.  添加书签功能［主要由 Gospodin Gyurov（即 Gogo） \<ggurov[at]yahoo.com> 开发］。
   4.  添加新命令：删除前一词/后一词（由 Gogo开发）。
   5.  添加搜索选项“循环查找”。
   6.  关于对话框添加致谢标签。
   7.  选项对话框添加杂项标签。
-  8.  添加三击选择一行功能（主要由 cfreeer <cfreeer@users.sf.net> 开发）。
+  8.  添加三击选择一行功能（主要由 cfreeer \<cfreeer[at]users.sf.net> 开发）。
   9.  添加保存文件时更新语法高亮功能（主要由 cfreeer 开发）。
   10. 添加 FreeBASIC 语法文件。
   11. 添加编码分组。
   12. 添加各历史纪录清除支持。
   13. 选项对话框添加十六进制区复制行为的更多选择。
-  14. 添加俄文翻译（由 Shamil Bikineyev 翻译）。
+  14. 添加俄文翻译（Shamil Bikineyev \<shamilbi[at]gmail.com> ）。
   15. 改善 Windows 下最大化功能（由 Gogo 开发）。
   16. 改善 Windows 下系统集成功能。
   17. 改善字数统计信息的显示效果。
   18. 更改选择下一词行为，同其他编辑器。
   19. 更改查找/替换对话框通知消息到该对话框的底条。
   20. 修正替换时不会循环查找的问题。
-  21. 修正中文版 Windows 下不能同时打开文件“a b”和“"aÀb”的问题。
+  21. 修正中文版 Windows 下不能同时打开文件“a b”和“aÀb”的问题。
   22. 修正当 debug 版 MadEdit/wxMEdit 失去鼠标捕获时断言错误的问题。
   23. 修正当正在选择文本时从 wxMEdit/MadEdit 切出导致的错误行为问题。
   24. 修正当文件从外部更新后点击编辑区导致错误行为的问题。
@@ -99,10 +99,10 @@
   7.  更新 RPM、debian、FreeBSD 打包文件。
   8.  修正自动换行最大行长设置过大导致重启程序崩溃问题。
   9.  改善编译配置。
-  10. 更新西班牙文翻译（Carlos Sánchez <carlos1994sanchez@gmail.com>）。
-  11. 更新日文翻译（Tilt <tiltstr@gmail.com>）。
+  10. 更新西班牙文翻译（Carlos Sánchez \<carlos1994sanchez[at]gmail.com>）。
+  11. 更新日文翻译（Tilt \<tiltstr[at]gmail.com>）。
   12. 更新简体中文翻译。
-  13. 更新正体/繁体中文翻译（Denir Li <denir.li@gmail.com>）。
+  13. 更新正体/繁体中文翻译（Denir Li \<denir.li[at]gmail.com>）。
   14. 其他小修改。
 
 更多改动参见[改动记录](https://github.com/hltj/wxMEdit/blob/master/ChangeLog)。

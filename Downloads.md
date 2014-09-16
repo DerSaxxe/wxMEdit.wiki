@@ -64,18 +64,18 @@ wxMEdit for RHEL 5 / CentOS 5 depend on libicu-4.2.1 and libicu-devel-4.2.1. Rem
 ### 2.9.7
   1.  added new encoding "CP437 Variant for ASCII-Art" to support ASCII-Art better.
   2.  added automatically checking for updates.
-  3.  added bookmark support `[` mainly by Gospodin Gyurov (aka Gogo) <ggurov@yahoo.com> `]`.
+  3.  added bookmark support \[ mainly by Gospodin Gyurov (aka Gogo) \<ggurov[at]yahoo.com> ].
   4.  added new commands: delete previous/next word (by Gogo).
   5.  added search option "Wrap around".
   6.  added Credits tab in About Dialog.
   7.  added Misc tab in Options Dialog.
-  8.  added selecting a line by triple click (mainly by cfreeer <cfreeer@users.sf.net>).
+  8.  added selecting a line by triple click (mainly by cfreeer \<cfreeer[at]users.sf.net>).
   9.  added updating syntax highlighting on saving file (mainly by cfreeer).
   10. added FreeBASIC syntax file.
   11. added grouping of encodings.
   12. added purging histories support.
   13. added more choices for copying in hex-area and them into Options Dialog.
-  14. added Russian translation (by Shamil Bikineyev).
+  14. added Russian translation by Shamil Bikineyev \<shamilbi[at]gmail.com>.
   15. improved maximized behavior under Windows (by Gogo).
   16. improved system integration under Windows.
   17. improved display effect of the Word-Count information.
@@ -99,10 +99,10 @@ wxMEdit for RHEL 5 / CentOS 5 depend on libicu-4.2.1 and libicu-devel-4.2.1. Rem
   7.  updated RPM, debian and FreeBSD packaging files.
   8.  fixed crash on restart if "Max line length before Line-Wrap" was set too large.
   9.  improved build configurations.
-  10. updated Spanish translation by Carlos Sánchez <carlos1994sanchez@gmail.com>.
-  11. updated Japanese translation by Tilt <tiltstr@gmail.com>.
+  10. updated Spanish translation by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  11. updated Japanese translation by Tilt \<tiltstr[at]gmail.com>.
   12. updated Simplified Chinese translation.
-  13. updated Traditional Chinese translation by Denir Li <denir.li@gmail.com>.
+  13. updated Traditional Chinese translation by Denir Li \<denir.li[at]gmail.com>.
   14. other minor changes.
 
 See [ChangeLog](https://github.com/hltj/wxMEdit/blob/master/ChangeLog) for more changes.
