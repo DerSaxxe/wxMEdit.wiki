@@ -1,4 +1,4 @@
-**[简体中文](Home_zh_CN) [日本語](Home_ja_JP)**
+**[简体中文](Home_zh_CN) [Español](Home_es) [日本語](Home_ja_JP)**
 ## wxMEdit
   * wxMEdit is a cross-platform Text/Hex Editor written in C++ & wxWidgets.
   * wxMEdit is an improved version of [MadEdit](http://sourceforge.net/projects/madedit/) which has been discontinued.
@@ -13,7 +13,7 @@
   * Added selecting a line by triple click.
   * Added FreeBASIC syntax file.
   * Added an option to place configuration files into %APPDATA% directory under Windows.
-  * Improved support for "Find & Replace".
+  * Improved support for "Find / Replace".
   * Improved Mac OS X support.
   * Improved system integration under Windows.
   * Improved encoding detection result.

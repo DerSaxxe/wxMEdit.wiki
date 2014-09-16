@@ -1,4 +1,4 @@
-**[English](Downloads) [日本語](Downloads_ja_JP)**
+**[English](Downloads) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
 # 下载
 ## 预发布版
 **最新的预发布版：2.9.7.2。**
