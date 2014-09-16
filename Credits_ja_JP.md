@@ -15,4 +15,4 @@
 | cfreeer           | wxMEdit / MadEdit のパッチ投稿者     |
 | Nagy Gabor        | wxMEdit / MadEdit のパッチ投稿者     |
 | codestation       | AUR 版 wxmedit パッケージの作成者    |
-| Michał Ziąbkowski | Gentoo 版 wxmedit パッケージの作成者 |
+| Michał Ziąbkowski | Wxmedit Gentoo パッケージのクリエータ |
