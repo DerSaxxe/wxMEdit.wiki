@@ -1,6 +1,6 @@
 **[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [English](Downloads) [Español](Downloads_es)**
 # ダウンロード
-## プレリリース
+<!--## プレリリース
 **最新のプレリリース: 2.9.7.2 .**
 
 | オペレーティング システム | アーキテクチャ | パッケージ |
@@ -9,40 +9,17 @@
 | FreeBSD 10.0     | i386         | [wxmedit-2.9.7.2-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxmedit-2.9.7.2-i386-icu53.txz) |
 | FreeBSD 10.0     | amd64        | [wxmedit-2.9.7.2-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxmedit-2.9.7.2-amd64-icu53.txz) |
 | その他            | その他        | [wxMEdit-2.9.7.2.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxMEdit-2.9.7.2.tar.gz) |
-
+-->
 ## 最新のリリース
-**現在のバージョン: 2.9.7 .**
+**現在のバージョン: 2.9.8 .**
 
 | オペレーティング システム | アーキテクチャ | パッケージ |
 |------------------------------|-----------------|---------|
-| Windows                      | i386/amd64      | [wxMEdit-2.9.7-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxMEdit-2.9.7-win32-bin.7z) |
-| Archlinux                    | any             | https://aur.archlinux.org/packages/wxmedit/ |
-| Gentoo                       | any             | http://gpo.zugaina.org/app-text/wxmedit |
-| Debian 6                     | i386            | [wxmedit_2.9.7-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_i386-icu44.deb) |
-| Debian 6                     | amd64           | [wxmedit_2.9.7-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_amd64-icu44.deb) |
-| Debian 7 / Ubuntu 12-13      | Loongson/mipsel | [wxmedit_2.9.7-1_mipsel-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_mipsel-icu48.deb) |
-| Debian 7 / Ubuntu 12-13      | i386            | [wxmedit_2.9.7-1_i386-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_i386-icu48.deb) |
-| Debian 7 / Ubuntu 12-13      | amd64           | [wxmedit_2.9.7-1_amd64-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_amd64-icu48.deb) |
-| Ubuntu 14                    | i386            | [wxmedit_2.9.7-1_i386-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_i386-icu52.deb) |
-| Ubuntu 14                    | amd64           | [wxmedit_2.9.7-1_amd64-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_amd64-icu52.deb) |
-| RHEL 5-6 / CentOS 5-6        | i386            | [wxmedit-2.9.7-1.i386-icu42.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.i386-icu42.rpm) |
-| RHEL 5-6 / CentOS 5-6        | amd64           | [wxmedit-2.9.7-1.x86_64-icu42.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.x86_64-icu42.rpm) |
-| Fedora 17                    | i686            | [wxmedit-2.9.7-1.i686-icu48.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.i686-icu48.rpm) |
-| Fedora 17                    | amd64           | [wxmedit-2.9.7-1.x86_64-icu48.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.x86_64-icu48.rpm) |
-| Fedora 18                    | i686            | [wxmedit-2.9.7-1.i686-icu49.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.i686-icu49.rpm) |
-| Fedora 18                    | amd64           | [wxmedit-2.9.7-1.x86_64-icu49.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.x86_64-icu49.rpm) |
-| Fedora 19-20                 | i686            | [wxmedit-2.9.7-1.i686-icu50.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.i686-icu50.rpm) |
-| Fedora 19-20/RHEL 7/CentOS 7 | amd64           | [wxmedit-2.9.7-1.x86_64-icu50.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.x86_64-icu50.rpm) |
-| FreeBSD 8.4                  | i386            | [wxmedit-2.9.7-i386-icu50-curl6.tbz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-i386-icu50-curl6.tbz) <hr> [wxmedit-2.9.7-i386-icu52-fb84.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-i386-icu52-fb84.txz) |
-| FreeBSD 8.4                  | amd64           | [wxmedit-2.9.7-amd64-icu50-curl6.tbz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-amd64-icu50-curl6.tbz) <hr> [wxmedit-2.9.7-amd64-icu52-fb84.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-amd64-icu52-fb84.txz) |
-| FreeBSD 9.2                  | i386            | [wxmedit-2.9.7-i386-icu50-curl7.tbz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-i386-icu50-curl7.tbz) <hr> [wxmedit-2.9.7-i386-icu52-fb92.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-i386-icu52-fb92.txz) |
-| FreeBSD 9.2                  | amd64           | [wxmedit-2.9.7-amd64-icu50-curl7.tbz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-amd64-icu50-curl7.tbz) <hr> [wxmedit-2.9.7-amd64-icu52-fb92.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-amd64-icu52-fb92.txz) |
-| FreeBSD 10.0                 | i386            | [wxmedit-2.9.7-i386-icu52.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-i386-icu52.txz) |
-| FreeBSD 10.0                 | amd64           | [wxmedit-2.9.7-amd64-icu52.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-amd64-icu52.txz) |
-| Mac OS X                     | i386/amd64      | [wxMEdit-2.9.7_OSXFix.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxMEdit-2.9.7_OSXFix.tar.gz) and follow [here](https://github.com/hltj/wxMEdit/issues/57) |
-| その他                        | any             | [wxMEdit-2.9.7.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxMEdit-2.9.7.tar.gz) |
+| Windows                      | i386/amd64      | [wxMEdit-2.9.8-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxMEdit-2.9.8-win32-bin.7z) |
+| Mac OS X                     | i386/amd64      | [wxMEdit-2.9.8.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxMEdit-2.9.8.tar.gz) and follow [here](https://github.com/hltj/wxMEdit/issues/57) |
+| その他                       | any             | [wxMEdit-2.9.8.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxMEdit-2.9.8.tar.gz) |
 
-wxMEdit RHEL 5 / CentOS 5 の libicu-4.2.1 と Remi RPMs を利用可能な libicu-devel-4.2.1 では内容が異なります :
+<!--wxMEdit RHEL 5 / CentOS 5 の libicu-4.2.1 と Remi RPMs を利用可能な libicu-devel-4.2.1 では内容が異なります :
 
 | オペレーティング システム | アーキテクチャ | パッケージ |
 |------------------|--------------|---------|
@@ -50,16 +27,27 @@ wxMEdit RHEL 5 / CentOS 5 の libicu-4.2.1 と Remi RPMs を利用可能な libi
 | RHEL 5/CentOS 5  | i386         | [libicu-devel-4.2.1-9.1.el5.remi.i386.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/i386/libicu-devel-4.2.1-9.1.el5.remi.i386.rpm) |
 | RHEL 5/CentOS 5  | amd64        | [libicu-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-4.2.1-9.1.el5.remi.x86_64.rpm) |
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
-
+-->
 ## 更新履歴
-### 2.9.7.2
-  1.  アップデートの自動確認と同じように手動アップデートで非同期的にチェック
-  2.  デフォルトウィンドウサイズを大きめに変更
-  3.  追加 - 16 進モードで編集中、16 進領域に 16 進文字列を貼り付ける際の選択肢
-  4.  新たに追加された機能: 16進領域への上書き貼り付け
-  5.  更新 - FreeBSD のパッケージングをポート経由の pkgng に切り替え
-  6.  更新 - 中国語翻訳
-  7.  その他マイナーチェンジとバグ修正.
+### 2.9.8
+  1.  追加 - 16 進モードで編集中、16 進領域に 16 進文字列を貼り付ける際の選択肢
+  2.  新たに追加された機能: 16進領域への上書き貼り付け
+  3.  追加 - 一般的なエンコーディングのエイリアスを使用してエンコーディング変換ダイアログボックスを表示
+  4.  追加 - ツールから開かれるホームページとダウンロードページを多言語化
+  5.  追加 - 中国語翻訳 zh_HK, zh_MO, zh_SG および zh に対応
+  6.  追加 - Windows の %APPDATA% ディレクトリに構成設定ファイルを配置するオプション
+  7.  デフォルトウィンドウサイズを大きめに変更
+  8.  アップデートの自動確認と同じように手動アップデートで非同期的にチェック
+  9.  改良 - エンコーディング グループ
+  10. 修正 - clang-analyzer によるバグ検出.
+  11. 修正 - Windows におけるデバッグ完了時のメモリリーク警告
+  12. 更新 - FreeBSD のパッケージングをポート経由の pkgng に切り替え
+  13. 更新 - 簡体字中国語翻訳
+  14. 更新 - 繁体字中国語翻訳 by Vincent_TW.
+  15. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  16. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
+  17. 更新 - ロシア語翻訳 by Shamil Bikineyev \<shamilbi[at]gmail.com>.
+  18. その他マイナーチェンジとバグ修正.
 
 ### 2.9.7
   1.  追加 - アスキーアートに適した新たなエンコーディング "CP437 Variant for ASCII-Art" に対応.

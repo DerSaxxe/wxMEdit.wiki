@@ -1,6 +1,6 @@
 **[正體中文](Downloads_zh_TW) [English](Downloads) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
 # 下载
-## 预发布版
+<!--## 预发布版
 **最新的预发布版：2.9.7.2。**
 
 | 操作系统          | 体系结构      | 包 |
@@ -9,40 +9,17 @@
 | FreeBSD 10.0     | i386         | [wxmedit-2.9.7.2-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxmedit-2.9.7.2-i386-icu53.txz) |
 | FreeBSD 10.0     | amd64        | [wxmedit-2.9.7.2-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxmedit-2.9.7.2-amd64-icu53.txz) |
 | Other            | other        | [wxMEdit-2.9.7.2.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxMEdit-2.9.7.2.tar.gz) |
-
+-->
 ##最新发布版
-**当前版本：2.9.7。**
+**当前版本：2.9.8。**
 
 | 操作系统                      | 体系结构         | 包 |
 |------------------------------|-----------------|----|
-| Windows                      | i386/amd64      | [wxMEdit-2.9.7-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxMEdit-2.9.7-win32-bin.7z) |
-| Archlinux                    | any             | https://aur.archlinux.org/packages/wxmedit/ |
-| Gentoo                       | any             | http://gpo.zugaina.org/app-text/wxmedit |
-| Debian 6                     | i386            | [wxmedit_2.9.7-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_i386-icu44.deb) |
-| Debian 6                     | amd64           | [wxmedit_2.9.7-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_amd64-icu44.deb) |
-| Debian 7 / Ubuntu 12-13      | Loongson/mipsel | [wxmedit_2.9.7-1_mipsel-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_mipsel-icu48.deb) |
-| Debian 7 / Ubuntu 12-13      | i386            | [wxmedit_2.9.7-1_i386-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_i386-icu48.deb) |
-| Debian 7 / Ubuntu 12-13      | amd64           | [wxmedit_2.9.7-1_amd64-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_amd64-icu48.deb) |
-| Ubuntu 14                    | i386            | [wxmedit_2.9.7-1_i386-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_i386-icu52.deb) |
-| Ubuntu 14                    | amd64           | [wxmedit_2.9.7-1_amd64-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit_2.9.7-1_amd64-icu52.deb) |
-| RHEL 5-6 / CentOS 5-6        | i386            | [wxmedit-2.9.7-1.i386-icu42.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.i386-icu42.rpm) |
-| RHEL 5-6 / CentOS 5-6        | amd64           | [wxmedit-2.9.7-1.x86_64-icu42.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.x86_64-icu42.rpm) |
-| Fedora 17                    | i686            | [wxmedit-2.9.7-1.i686-icu48.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.i686-icu48.rpm) |
-| Fedora 17                    | amd64           | [wxmedit-2.9.7-1.x86_64-icu48.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.x86_64-icu48.rpm) |
-| Fedora 18                    | i686            | [wxmedit-2.9.7-1.i686-icu49.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.i686-icu49.rpm) |
-| Fedora 18                    | amd64           | [wxmedit-2.9.7-1.x86_64-icu49.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.x86_64-icu49.rpm) |
-| Fedora 19-20                 | i686            | [wxmedit-2.9.7-1.i686-icu50.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.i686-icu50.rpm) |
-| Fedora 19-20/RHEL 7/CentOS 7 | amd64           | [wxmedit-2.9.7-1.x86_64-icu50.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-1.x86_64-icu50.rpm) |
-| FreeBSD 8.4                  | i386            | [wxmedit-2.9.7-i386-icu50-curl6.tbz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-i386-icu50-curl6.tbz) <hr> [wxmedit-2.9.7-i386-icu52-fb84.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-i386-icu52-fb84.txz) |
-| FreeBSD 8.4                  | amd64           | [wxmedit-2.9.7-amd64-icu50-curl6.tbz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-amd64-icu50-curl6.tbz) <hr> [wxmedit-2.9.7-amd64-icu52-fb84.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-amd64-icu52-fb84.txz) |
-| FreeBSD 9.2                  | i386            | [wxmedit-2.9.7-i386-icu50-curl7.tbz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-i386-icu50-curl7.tbz) <hr> [wxmedit-2.9.7-i386-icu52-fb92.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-i386-icu52-fb92.txz) |
-| FreeBSD 9.2                  | amd64           | [wxmedit-2.9.7-amd64-icu50-curl7.tbz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-amd64-icu50-curl7.tbz) <hr> [wxmedit-2.9.7-amd64-icu52-fb92.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-amd64-icu52-fb92.txz) |
-| FreeBSD 10.0                 | i386            | [wxmedit-2.9.7-i386-icu52.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-i386-icu52.txz) |
-| FreeBSD 10.0                 | amd64           | [wxmedit-2.9.7-amd64-icu52.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxmedit-2.9.7-amd64-icu52.txz) |
-| Mac OS X                     | i386/amd64      | [wxMEdit-2.9.7_OSXFix.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxMEdit-2.9.7_OSXFix.tar.gz) 并参见[这里](https://github.com/hltj/wxMEdit/issues/57)安装 |
-| Other                        | any             | [wxMEdit-2.9.7.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.7/wxMEdit-2.9.7.tar.gz) |
+| Windows                      | i386/amd64      | [wxMEdit-2.9.8-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxMEdit-2.9.8-win32-bin.7z) |
+| Mac OS X                     | i386/amd64      | [wxMEdit-2.9.8.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxMEdit-2.9.8.tar.gz) 并参见[这里](https://github.com/hltj/wxMEdit/issues/57)安装 |
+| Other                        | any             | [wxMEdit-2.9.8.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxMEdit-2.9.8.tar.gz) |
 
-用于 RHEL 5 / CentOS 5 的 wxMEdit 依赖于 libicu-4.2.1 和 libicu-devel-4.2.1。可以用 Remi RPM 包：
+<!--用于 RHEL 5 / CentOS 5 的 wxMEdit 依赖于 libicu-4.2.1 和 libicu-devel-4.2.1。可以用 Remi RPM 包：
 
 | 操作系统          | 体系结构      | 包 |
 |------------------|--------------|----|
@@ -50,16 +27,27 @@
 | RHEL 5/CentOS 5  | i386         | [libicu-devel-4.2.1-9.1.el5.remi.i386.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/i386/libicu-devel-4.2.1-9.1.el5.remi.i386.rpm) |
 | RHEL 5/CentOS 5  | amd64        | [libicu-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-4.2.1-9.1.el5.remi.x86_64.rpm) |
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
-
+-->
 ## 改动记录
-### 2.9.7.2
-  1. 手动更新检测像自动更新一样的异步进行。
-  2. 增大窗口默认大小。
-  3. 十六进制编辑区域编辑时，添加是否粘贴为十六进制串的更多选择。
-  4. 添加新功能：在十六进制编辑区域覆盖粘贴。
-  5. 更新 FreeBSD 打包配置，采用 ports 方式，切换到 pkgng。
-  6. 更新简繁中文翻译。
-  7. 其他小修改及问题修正。
+### 2.9.8
+  1.  添加是否在十六进制编辑区域粘贴为十六进制串的更多选择。
+  2.  添加新功能：在十六进制编辑区域覆盖粘贴。
+  3.  添加更多常用编码别名并在编码转换对话框中显示。
+  4.  打开主页或下载页时，添加本地化支持。
+  5.  添加 zh_HK、zh_MO、zh_SG 和 zh 中文翻译支持。
+  6.  添加将 Windows 下配置文件放在 %APPDATA% 目录中的选项。
+  7.  增大窗口默认大小。
+  8.  手动更新检测像自动更新一样的异步进行。
+  9.  改进编码分组。
+  10. 修正 clang-analyzer 检测到的问题。
+  11. 修正 Windows 下调试结束时的内存泄露警告。
+  12. 更新 FreeBSD 打包配置，采用 ports 方式，切换到 pkgng。
+  13. 更新简体中文翻译。
+  14. 更新繁体中文翻译（Vincent_TW）。
+  15. 更新西班牙文翻译（Carlos Sánchez \<carlos1994sanchez[at]gmail.com>）。
+  16. 更新日文翻译（Tilt \<tiltstr[at]gmail.com>）。
+  17. 更新俄文翻译（Shamil Bikineyev \<shamilbi[at]gmail.com>）。
+  18. 其他小修改及问题修正。
 
 ### 2.9.7
   1.  添加新编码“用于 ASCII 艺术的 CP437 变体”以更好支持 ASCII 艺术。
@@ -74,7 +62,7 @@
   10. 添加 FreeBASIC 语法文件。
   11. 添加编码分组。
   12. 添加各历史纪录清除支持。
-  13. 选项对话框添加十六进制区复制行为的更多选择。
+  13. 添加十六进制区复制行为的更多选择并添加到选项对话框。
   14. 添加俄文翻译（Shamil Bikineyev \<shamilbi[at]gmail.com> ）。
   15. 改善 Windows 下最大化功能（由 Gogo 开发）。
   16. 改善 Windows 下系统集成功能。
