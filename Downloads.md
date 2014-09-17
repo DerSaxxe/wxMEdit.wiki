@@ -74,7 +74,7 @@ wxMEdit for RHEL 5 / CentOS 5 depend on libicu-4.2.1 and libicu-devel-4.2.1. Rem
   10. added FreeBASIC syntax file.
   11. added grouping of encodings.
   12. added purging histories support.
-  13. added more choices for copying in hex-area and them into Options Dialog.
+  13. added more choices for copying in hex-area and added them into Options Dialog.
   14. added Russian translation by Shamil Bikineyev \<shamilbi[at]gmail.com>.
   15. improved maximized behavior under Windows (by Gogo).
   16. improved system integration under Windows.
