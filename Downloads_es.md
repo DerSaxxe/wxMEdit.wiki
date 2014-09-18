@@ -16,6 +16,10 @@
 | Sistema Operativo            | Arquitectura    | Paquete |
 |------------------------------|-----------------|---------|
 | Windows                      | i386/amd64      | [wxMEdit-2.9.8-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxMEdit-2.9.8-win32-bin.7z) |
+| RHEL 6 / CentOS 6            | i386            | [wxmedit-2.9.8-1.i386-icu42.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-1.i386-icu42.rpm) |
+| RHEL 6 / CentOS 6            | amd64           | [wxmedit-2.9.8-1.x86_64-icu42.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-1.x86_64-icu42.rpm) |
+| FreeBSD 10.0                 | i386            | [wxmedit-2.9.8-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-i386-icu53.txz) |
+| FreeBSD 10.0                 | amd64           | [wxmedit-2.9.8-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-amd64-icu53.txz) |
 | Mac OS X                     | i386/amd64      | [wxMEdit-2.9.8.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxMEdit-2.9.8.tar.gz) y seguir [aquí](https://github.com/hltj/wxMEdit/issues/57) |
 | Otros                        | cualquiera      | [wxMEdit-2.9.8.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxMEdit-2.9.8.tar.gz) |
 
