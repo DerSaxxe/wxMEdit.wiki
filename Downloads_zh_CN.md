@@ -50,8 +50,7 @@
   14. 更新繁体中文翻译（Vincent_TW）。
   15. 更新西班牙文翻译（Carlos Sánchez \<carlos1994sanchez[at]gmail.com>）。
   16. 更新日文翻译（Tilt \<tiltstr[at]gmail.com>）。
-  17. 更新俄文翻译（Shamil Bikineyev \<shamilbi[at]gmail.com>）。
-  18. 其他小修改及问题修正。
+  17. 其他小修改及问题修正。
 
 ### 2.9.7
   1.  添加新编码“用于 ASCII 艺术的 CP437 变体”以更好支持 ASCII 艺术。

@@ -50,8 +50,7 @@
   14. updated Traditional Chinese translation by Vincent_TW.
   15. updated Spanish translation by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
   16. updated Japanese translation by Tilt \<tiltstr[at]gmail.com>.
-  17. updated Russian translation by Shamil Bikineyev \<shamilbi[at]gmail.com>.
-  18. other minor changes and bug fixes.
+  17. other minor changes and bug fixes.
 
 ### 2.9.7
   1.  added new encoding "CP437 Variant for ASCII-Art" to support ASCII-Art better.

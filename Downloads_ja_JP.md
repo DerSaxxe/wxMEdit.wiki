@@ -50,8 +50,7 @@
   14. 更新 - 繁体字中国語翻訳 by Vincent_TW.
   15. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
   16. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
-  17. 更新 - ロシア語翻訳 by Shamil Bikineyev \<shamilbi[at]gmail.com>.
-  18. その他マイナーチェンジとバグ修正.
+  17. その他マイナーチェンジとバグ修正.
 
 ### 2.9.7
   1.  追加 - アスキーアートに適した新たなエンコーディング "CP437 Variant for ASCII-Art" に対応.

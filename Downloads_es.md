@@ -50,8 +50,7 @@
   14. actualizada traducción al Chino Tradicional por Vincent_TW.
   15. Actualizada traducción al Español por Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
   16. actualizada traducción al Japonés por Tilt \<tiltstr[at]gmail.com>.
-  17. actualizada traducción al Ruso por Shamil Bikineyev \<shamilbi[at]gmail.com>.
-  18. otros cambios menores y correcciones de errores.
+  17. otros cambios menores y correcciones de errores.
 
 ### 2.9.7
   1.  añadida nueva codificación "CP437 Variante para ASCII-Art" para mejor soporte ASCII-Art .
