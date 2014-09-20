@@ -16,8 +16,25 @@
 | Sistema Operativo            | Arquitectura    | Paquete |
 |------------------------------|-----------------|---------|
 | Windows                      | i386/amd64      | [wxMEdit-2.9.8-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxMEdit-2.9.8-win32-bin.7z) |
+| Gentoo                       | any             | http://gpo.zugaina.org/app-text/wxmedit |
+| Debian 6                     | i386            | [wxmedit_2.9.8-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_i386-icu44.deb) |
+| Debian 6                     | amd64           | [wxmedit_2.9.8-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_amd64-icu44.deb) |
+| Debian 7 / Ubuntu 12-13      | i386            | [wxmedit_2.9.8-1_i386-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_i386-icu48.deb) |
+| Debian 7 / Ubuntu 12-13      | amd64           | [wxmedit_2.9.8-1_amd64-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_amd64-icu48.deb) |
+| Ubuntu 14                    | i386            | [wxmedit_2.9.8-1_i386-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_i386-icu52.deb) |
+| Ubuntu 14                    | amd64           | [wxmedit_2.9.8-1_amd64-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_amd64-icu52.deb) |
 | RHEL 6 / CentOS 6            | i386            | [wxmedit-2.9.8-1.i386-icu42.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-1.i386-icu42.rpm) |
 | RHEL 6 / CentOS 6            | amd64           | [wxmedit-2.9.8-1.x86_64-icu42.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-1.x86_64-icu42.rpm) |
+| Fedora 17                    | i686            | [wxmedit-2.9.8-1.i686-icu48.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-1.i686-icu48.rpm) |
+| Fedora 17                    | amd64           | [wxmedit-2.9.8-1.x86_64-icu48.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-1.x86_64-icu48.rpm) |
+| Fedora 18                    | i686            | [wxmedit-2.9.8-1.i686-icu49.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-1.i686-icu49.rpm) |
+| Fedora 18                    | amd64           | [wxmedit-2.9.8-1.x86_64-icu49.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-1.x86_64-icu49.rpm) |
+| Fedora 19-20                 | i686            | [wxmedit-2.9.8-1.i686-icu50.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-1.i686-icu50.rpm) |
+| Fedora 19-20/RHEL 7/CentOS 7 | amd64           | [wxmedit-2.9.8-1.x86_64-icu50.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-1.x86_64-icu50.rpm) |
+| FreeBSD 8.4                  | i386            | [wxmedit-2.9.8-i386-icu53-fb84.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-i386-icu53-fb84.txz) |
+| FreeBSD 8.4                  | amd64           | [wxmedit-2.9.8-amd64-icu53-fb84.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-amd64-icu53-fb84.txz) |
+| FreeBSD 9.2                  | i386            | [wxmedit-2.9.8-i386-icu53-fb93.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-i386-icu53-fb93.txz) |
+| FreeBSD 9.2                  | amd64           | [wxmedit-2.9.8-amd64-icu53-fb93.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-amd64-icu53-fb93.txz) |
 | FreeBSD 10.0                 | i386            | [wxmedit-2.9.8-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-i386-icu53.txz) |
 | FreeBSD 10.0                 | amd64           | [wxmedit-2.9.8-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit-2.9.8-amd64-icu53.txz) |
 | Mac OS X                     | i386/amd64      | [wxMEdit-2.9.8.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxMEdit-2.9.8.tar.gz) y seguir [aquí](https://github.com/hltj/wxMEdit/issues/57) |
