@@ -16,6 +16,7 @@
 | 作業系統                      | 體系結構         | 套件 |
 |------------------------------|-----------------|----|
 | Windows                      | i386/amd64      | [wxMEdit-2.9.8-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxMEdit-2.9.8-win32-bin.7z) |
+| Archlinux                    | any             | https://aur.archlinux.org/packages/wxmedit/ |
 | Gentoo                       | any             | http://gpo.zugaina.org/app-text/wxmedit |
 | Debian 6                     | i386            | [wxmedit_2.9.8-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_i386-icu44.deb) |
 | Debian 6                     | amd64           | [wxmedit_2.9.8-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_amd64-icu44.deb) |
