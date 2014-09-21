@@ -15,4 +15,4 @@
 | cfreeer           | Presentador de parche para wxMEdit/MadEdit |
 | Nagy Gabor        | Presentador de parche para wxMEdit/MadEdit |
 | codestation       | Creador del paquete wxmedit en AUR         |
-| Michał Ziąbkowski | Creador de paquete Gentoo wxmedit          |
+| Michał Ziąbkowski | Creador del paquete Gentoo wxmedit         |
