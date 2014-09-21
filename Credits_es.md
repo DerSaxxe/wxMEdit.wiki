@@ -1,3 +1,4 @@
+<!-- vim: set ambw=single: -->
 **[简体中文](Credits_zh_CN) [正體中文](Credits_zh_TW) [English](Credits) [日本語](Credits_ja_JP)**
 
 |                   |                                            |
@@ -5,6 +6,7 @@
 | JiaYanwei         | Mantenedor actual de wxMEdit               |
 | Alston Chen       | Creador de MadEdit                         |
 | Tilt              | Traducción al japonés                      |
+| Angelo Contardi   | Traducción al Italiano                     |
 | Carlos Sánchez    | Traducción al Español                      |
 | Denir Li          | Traducción al Chino Tradicional            |
 | Vincent_TW        | Traducción al Chino Tradicional            |

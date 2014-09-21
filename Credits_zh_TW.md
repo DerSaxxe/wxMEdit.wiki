@@ -1,3 +1,4 @@
+<!-- vim: set ambw=single: -->
 **[简体中文](Credits_zh_CN) [English](Credits) [Español](Credits_es) [日本語](Credits_ja_JP)**
 
 |                   |                            |
@@ -5,6 +6,7 @@
 | JiaYanwei         | wxMEdit 目前維護人         |
 | Alston Chen       | MadEdit 創始人             |
 | Tilt              | 日文翻譯                   |
+| Angelo Contardi   | 義大利文翻譯               |
 | Carlos Sánchez    | 西班牙文翻譯               |
 | Denir Li          | 繁體中文翻譯               |
 | Vincent_TW        | 繁體中文翻譯               |
