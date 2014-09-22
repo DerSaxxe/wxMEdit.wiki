@@ -20,6 +20,7 @@
 | Gentoo                       | any             | http://gpo.zugaina.org/app-text/wxmedit |
 | Debian 6                     | i386            | [wxmedit_2.9.8-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_i386-icu44.deb) |
 | Debian 6                     | amd64           | [wxmedit_2.9.8-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_amd64-icu44.deb) |
+| Debian 7 / Ubuntu 12-13      | mipsel          | [wxmedit_2.9.8-1_mipsel-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_mipsel-icu48.deb) |
 | Debian 7 / Ubuntu 12-13      | i386            | [wxmedit_2.9.8-1_i386-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_i386-icu48.deb) |
 | Debian 7 / Ubuntu 12-13      | amd64           | [wxmedit_2.9.8-1_amd64-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_amd64-icu48.deb) |
 | Ubuntu 14                    | i386            | [wxmedit_2.9.8-1_i386-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.8/wxmedit_2.9.8-1_i386-icu52.deb) |
