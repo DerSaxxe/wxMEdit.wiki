@@ -53,19 +53,19 @@
 -->
 ## 改动记录
 ### 2.9.9
-  1.  added right-click context menu for each tab.
-  2.  added more information for Word Count Dialog.
-  3.  added new feature: close files under given folder.
-  4.  added new features: close to the left/right, close all but this.
-  5.  added bookmark buttons to toolbar.
-  6.  added encoding aliases support for Find-in-Files Dialog and Options Dialog.
-  7.  added always saving & restoring normalize window size support for UNIX like OS.
-  8.  improved localization for syntax title.
-  9.  fixed crash when saving a empty file.
-  10. fixed crash when opening Find Dialog with max line length \< 100 and find-text history not empty.
-  11. fixed crash when purging find/replace-text history immediately after wxMEdit start.
-  12. fixed that syntax type is always reset on saving even manually changed.
-  13. updated translations of wxmedit.desktop.
+  1.  标签上添加右键菜单。
+  2.  字数统计对话框添加更多信息。
+  3.  添加新功能：关闭指定文件夹下的文件。
+  4.  添加新功能：关闭左/右侧所有标签，关闭所有其他标签。
+  5.  工具栏上添加书签操作图标。
+  6.  多文件查找对话框及选项对话框添加编码别名支持。
+  7.  类 UNIX 系统添加总是保存及恢复窗口的常规尺寸支持。
+  8.  改进语法名称的本地化翻译。
+  9.  修正保存空文件崩溃问题。
+  10. 修正当最大行长设定小于 100 且查找文本历史纪录非空时打开查找对话框崩溃问题。
+  11. 修正运行 wxMEdit 后立即清除查找/替换文本历史纪录时崩溃问题。
+  12. 修正即便人为选择了语法类型，保存文件时还总会重置问题。
+  13. 更新 wxmedit.desktop 各语言翻译。
   14. 更新简体中文翻译。
   15. 更新繁体中文翻译（Vincent_TW）。
   16. 更新西班牙文翻译（Carlos Sánchez \<carlos1994sanchez[at]gmail.com>）。

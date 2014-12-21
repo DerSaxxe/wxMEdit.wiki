@@ -9,7 +9,7 @@
 ## 相对 MadEdit 0.2.9 主要改动
   * 新增自动更新检测功能。
   * 新增书签功能。
-  * Added right-click context menu for each tab.
+  * 新增标签右键菜单。
   * 新增历史纪录清除功能。
   * 新增三击选择一行功能。
   * 新增 FreeBASIC 语法支持。
