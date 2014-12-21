@@ -9,6 +9,7 @@
 ## Cambios principales desde MadEdit 0.2.9
   * Añadido comprobar automáticamente si hay actualizaciones.
   * Añdido soporte de marcador.
+  * Added right-click context menu for each tab.
   * Añadido soporte para purgar historiales.
   * Añadido seleccionar una línea con triple clic.
   * Añadido archivo de sintaxis FreeBASIC.

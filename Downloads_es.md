@@ -1,14 +1,14 @@
 **[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [English](Downloads) [日本語](Downloads_ja_JP)**
 # Descargas
 <!--## Version preliminar
-**La versión preliminar más reciente es: 2.9.7.2 .**
+**La versión preliminar más reciente es: 2.9.8.3 .**
 
 | Sistema Operativo | Arquitectura | Paquete |
 |-------------------|--------------|---------|
-| Windows           | i386/amd64   | [wxMEdit-2.9.7.2-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxMEdit-2.9.7.2-win32-bin.7z) |
-| FreeBSD 10.0      | i386         | [wxmedit-2.9.7.2-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxmedit-2.9.7.2-i386-icu53.txz) |
-| FreeBSD 10.0      | amd64        | [wxmedit-2.9.7.2-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxmedit-2.9.7.2-amd64-icu53.txz) |
-| Otros             | Otros        | [wxMEdit-2.9.7.2.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxMEdit-2.9.7.2.tar.gz) |
+| Windows           | i386/amd64   | [wxMEdit-2.9.8.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxMEdit-2.9.8.3-win32-bin.7z) |
+| FreeBSD 10.0      | i386         | [wxmedit-2.9.8.3-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxmedit-2.9.8.3-i386-icu53.txz) |
+| FreeBSD 10.0      | amd64        | [wxmedit-2.9.8.3-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxmedit-2.9.8.3-amd64-icu53.txz) |
+| Otros             | Otros        | [wxMEdit-2.9.8.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxMEdit-2.9.8.3.tar.gz) |
 -->
 ## Ultimo Lanzamiento
 **La versión actual es: 2.9.8 .**
@@ -52,6 +52,26 @@
 | RHEL 5/CentOS 5   | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## Hitorial de cambios
+### 2.9.9
+  1.  added right-click context menu for each tab.
+  2.  added more information for Word Count Dialog.
+  3.  added new feature: close files under given folder.
+  4.  added new features: close to the left/right, close all but this.
+  5.  added bookmark buttons to toolbar.
+  6.  added encoding aliases support for Find-in-Files Dialog and Options Dialog.
+  7.  added always saving & restoring normalize window size support for UNIX like OS.
+  8.  improved localization for syntax title.
+  9.  fixed crash when saving a empty file.
+  10. fixed crash when opening Find Dialog with max line length \< 100 and find-text history not empty.
+  11. fixed crash when purging find/replace-text history immediately after wxMEdit start.
+  12. fixed that syntax type is always reset on saving even manually changed.
+  13. updated translations of wxmedit.desktop.
+  14. actualizada traducción al Chino Simplificado.
+  15. actualizada traducción al Chino Tradicional por Vincent_TW.
+  16. actualizada traducción al Español por Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  17. actualizada traducción al Japonés por Tilt \<tiltstr[at]gmail.com>.
+  18. otros cambios menores y correcciones de errores.
+
 ### 2.9.8
   1.  añadida más opciones para pegar  como hexadecimal-cadena en área hexadecimal al editar en modo hexadecimal.
   2.  añadida nueva característica: Pegado con Sobreescritura en Area Hexadecimal.
@@ -67,7 +87,7 @@
   12. actualizado empaquetado FreeBSD que cambio a pkgng a través de puertos.
   13. actualizada traducción al Chino Simplificado.
   14. actualizada traducción al Chino Tradicional por Vincent_TW.
-  15. Actualizada traducción al Español por Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  15. actualizada traducción al Español por Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
   16. actualizada traducción al Japonés por Tilt \<tiltstr[at]gmail.com>.
   17. otros cambios menores y correcciones de errores.
 
@@ -98,22 +118,6 @@
   24. corregido comportamiento incorrecto cuando se actualiza un archivo abierto y se hace clic en el área de edición.
   25. actualizadas las traducciones al Chino Simplificado, Japonés, Español.
   26. otros cambios menores y correcciones de errores.
-
-### 2.9.6
-  1.  mejorado soporte para Mac OS X.
-  2.  rediseñado todos  dialogos con wxSmith y corregido todos los problemas de tamaño de diálogo.
-  3.  refactorizado Detector de Codificación y corregido detección de problemas de codificación.
-  4.  corregido problema repintando modo hexadecimal bajo Windows.
-  5.  corregido accidente en Sistemas Operativos como Unix cuando está abierto Buscar en archivos el panel de resultados si el cursor estaba en encima de varias líneas de área de edición de texto.
-  6.  corregido error wxWidgets cuando la asociación de archivos es removida.
-  7.  actualizado archivos de empaquetado RPM, debian y FreeBSD.
-  8.  Corregido fallo al reiniciar si "la longitud máxima de línea antes de la ajute de línea" fue demasiado grande.
-  9.  mejorada configuraciones de generación.
-  10. actualizada traducción al Español por Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
-  11. actualizada traducción al Japonés por Tilt \<tiltstr[at]gmail.com>.
-  12. actualizada traducción al Chino Simplificado.
-  13. actualizada traducción al Chino Tradicional por Denir Li \<denir.li[at]gmail.com>.
-  14. otros cambios menores.
 
 Ver [ChangeLog](https://github.com/hltj/wxMEdit/blob/master/ChangeLog) para más cambios.
 

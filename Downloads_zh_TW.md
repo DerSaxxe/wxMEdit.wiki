@@ -1,14 +1,14 @@
 **[简体中文](Downloads_zh_CN) [English](Downloads) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
 # 下載
 <!--## 預發佈版
-**最新的預發佈版：2.9.7.2。**
+**最新的預發佈版：2.9.8.3。**
 
 | 作業系統          | 體系結構      | 套件 |
 |------------------|--------------|----|
-| Windows          | i386/amd64   | [wxMEdit-2.9.7.2-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxMEdit-2.9.7.2-win32-bin.7z) |
-| FreeBSD 10.0     | i386         | [wxmedit-2.9.7.2-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxmedit-2.9.7.2-i386-icu53.txz) |
-| FreeBSD 10.0     | amd64        | [wxmedit-2.9.7.2-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxmedit-2.9.7.2-amd64-icu53.txz) |
-| Other            | other        | [wxMEdit-2.9.7.2.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxMEdit-2.9.7.2.tar.gz) |
+| Windows          | i386/amd64   | [wxMEdit-2.9.8.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxMEdit-2.9.8.3-win32-bin.7z) |
+| FreeBSD 10.0     | i386         | [wxmedit-2.9.8.3-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxmedit-2.9.8.3-i386-icu53.txz) |
+| FreeBSD 10.0     | amd64        | [wxmedit-2.9.8.3-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxmedit-2.9.8.3-amd64-icu53.txz) |
+| Other            | other        | [wxMEdit-2.9.8.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxMEdit-2.9.8.3.tar.gz) |
 -->
 ##最新發佈版
 **目前版本：2.9.8。**
@@ -52,6 +52,26 @@
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## 更動記錄
+### 2.9.9
+  1.  added right-click context menu for each tab.
+  2.  added more information for Word Count Dialog.
+  3.  added new feature: close files under given folder.
+  4.  added new features: close to the left/right, close all but this.
+  5.  added bookmark buttons to toolbar.
+  6.  added encoding aliases support for Find-in-Files Dialog and Options Dialog.
+  7.  added always saving & restoring normalize window size support for UNIX like OS.
+  8.  improved localization for syntax title.
+  9.  fixed crash when saving a empty file.
+  10. fixed crash when opening Find Dialog with max line length \< 100 and find-text history not empty.
+  11. fixed crash when purging find/replace-text history immediately after wxMEdit start.
+  12. fixed that syntax type is always reset on saving even manually changed.
+  13. updated translations of wxmedit.desktop.
+  14. 更新簡體中文翻譯。
+  15. 更新繁體中文翻譯（Vincent_TW）。
+  16. 更新西班牙文翻譯（Carlos Sanchez \<carlos1994sanchez[at]gmail.com>）。
+  17. 更新日文翻譯（Tilt \<tiltstr[at]gmail.com>）。
+  18. 其它小修改及問題修正。
+
 ### 2.9.8
   1.  增加是否在十六進位編輯區域貼上為十六進位字串的更多選擇。
   2.  增加新功能：在十六進位編輯區域覆蓋貼上。
@@ -98,22 +118,6 @@
   24. 修正當檔案從外部更新後單按編輯區導致錯誤行為的問題。
   25. 更新簡體中文、日文、西班牙文翻譯。
   26. 其它小修改及問題修正。
-
-### 2.9.6
-  1.  改進 Mac OS X 支援。
-  2.  用 wxSmith 重做各對話框並修正對話框大小問題。
-  3.  重構編碼辨識邏輯修正編碼辨識問題。
-  4.  修正 Windows 下十六進位模式重繪問題。
-  5.  修正泛 Unix 作業系統下當游標在編輯區最上幾行時開啟多檔案尋找結果面板當掉問題。
-  6.  修正當取消檔案關聯時 wxWidgets 報錯問題。
-  7.  更新 RPM、debian、FreeBSD 封裝檔案。
-  8.  修正自動換行最大行長設定過大導致重啟程式當掉問題。
-  9.  改善編譯設定。
-  10. 更新西班牙文翻譯（Carlos Sánchez \<carlos1994sanchez[at]gmail.com>）。
-  11. 更新日文翻譯（Tilt \<tiltstr[at]gmail.com>）。
-  12. 更新簡體中文翻譯。
-  13. 更新正體/繁體中文翻譯（Denir Li \<denir.li[at]gmail.com>）。
-  14. 其它小修改。
 
 更多更動參考[更動記錄](https://github.com/hltj/wxMEdit/blob/master/ChangeLog)。
 

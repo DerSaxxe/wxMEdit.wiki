@@ -1,14 +1,14 @@
 **[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
 # Downloads
 <!--## Prerelease
-**The lastest prerelease is: 2.9.7.2 .**
+**The lastest prerelease is: 2.9.8.3 .**
 
 | Operating System | Architecture | Package |
 |------------------|--------------|---------|
-| Windows          | i386/amd64   | [wxMEdit-2.9.7.2-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxMEdit-2.9.7.2-win32-bin.7z) |
-| FreeBSD 10.0     | i386         | [wxmedit-2.9.7.2-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxmedit-2.9.7.2-i386-icu53.txz) |
-| FreeBSD 10.0     | amd64        | [wxmedit-2.9.7.2-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxmedit-2.9.7.2-amd64-icu53.txz) |
-| Other            | other        | [wxMEdit-2.9.7.2.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.7.2/wxMEdit-2.9.7.2.tar.gz) |
+| Windows          | i386/amd64   | [wxMEdit-2.9.8.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxMEdit-2.9.8.3-win32-bin.7z) |
+| FreeBSD 10.0     | i386         | [wxmedit-2.9.8.3-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxmedit-2.9.8.3-i386-icu53.txz) |
+| FreeBSD 10.0     | amd64        | [wxmedit-2.9.8.3-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxmedit-2.9.8.3-amd64-icu53.txz) |
+| Other            | other        | [wxMEdit-2.9.8.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxMEdit-2.9.8.3.tar.gz) |
 -->
 ## Latest Release
 **The current version is: 2.9.8 .**
@@ -52,6 +52,26 @@
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## Change Log
+### 2.9.9
+  1.  added right-click context menu for each tab.
+  2.  added more information for Word Count Dialog.
+  3.  added new feature: close files under given folder.
+  4.  added new features: close to the left/right, close all but this.
+  5.  added bookmark buttons to toolbar.
+  6.  added encoding aliases support for Find-in-Files Dialog and Options Dialog.
+  7.  added always saving & restoring normalize window size support for UNIX like OS.
+  8.  improved localization for syntax title.
+  9.  fixed crash when saving a empty file.
+  10. fixed crash when opening Find Dialog with max line length \< 100 and find-text history not empty.
+  11. fixed crash when purging find/replace-text history immediately after wxMEdit start.
+  12. fixed that syntax type is always reset on saving even manually changed.
+  13. updated translations of wxmedit.desktop.
+  14. updated Simplified Chinese translation.
+  15. updated Traditional Chinese translation by Vincent_TW.
+  16. updated Spanish translation by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  17. updated Japanese translation by Tilt \<tiltstr[at]gmail.com>.
+  18. other minor changes and bug fixes.
+
 ### 2.9.8
   1.  added more choices for whether pasting as hex-string in hex-area when editing in hex-mode.
   2.  added new feature: Paste with Overwriting in Hex Area.
@@ -98,22 +118,6 @@
   24. fixed incorrect behavior when update an opened file and then click the editing area.
   25. updated Simplified Chinese, Japanese, Spanish translations.
   26. other minor changes and bug fixes.
-
-### 2.9.6
-  1.  improved Mac OS X support.
-  2.  redesigned all dialogs with wxSmith and fixed dialog size problems.
-  3.  refactored Encoding Detector and fixed encoding detection problems.
-  4.  fixed hex mode repaint problem under windows.
-  5.  fixed crash under Unix like OS when open Find In Files Result panel if the caret was in top several lines of text editing area.
-  6.  fixed wxWidgets error when remove file association.
-  7.  updated RPM, debian and FreeBSD packaging files.
-  8.  fixed crash on restart if "Max line length before Line-Wrap" was set too large.
-  9.  improved build configurations.
-  10. updated Spanish translation by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
-  11. updated Japanese translation by Tilt \<tiltstr[at]gmail.com>.
-  12. updated Simplified Chinese translation.
-  13. updated Traditional Chinese translation by Denir Li \<denir.li[at]gmail.com>.
-  14. other minor changes.
 
 See [ChangeLog](https://github.com/hltj/wxMEdit/blob/master/ChangeLog) for more changes.
 
