@@ -53,19 +53,19 @@
 -->
 ## 更新履歴
 ### 2.9.9
-  1.  added right-click context menu for each tab.
-  2.  added more information for Word Count Dialog.
-  3.  added new feature: close files under given folder.
-  4.  added new features: close to the left/right, close all but this.
-  5.  added bookmark buttons to toolbar.
-  6.  added encoding aliases support for Find-in-Files Dialog and Options Dialog.
-  7.  added always saving & restoring normalize window size support for UNIX like OS.
-  8.  improved localization for syntax title.
-  9.  fixed crash when saving a empty file.
-  10. fixed crash when opening Find Dialog with max line length \< 100 and find-text history not empty.
-  11. fixed crash when purging find/replace-text history immediately after wxMEdit start.
-  12. fixed that syntax type is always reset on saving even manually changed.
-  13. updated translations of wxmedit.desktop.
+  1.  追加 - タブ毎の右クリックコンテキストメニュー
+  2.  追加 - 単語数カウントダイアログの情報
+  3.  追加 - 新たな機能: 指定フォルダ以下のファイルを閉じる
+  4.  追加 - 新たな機能: 左/右側すべてを閉じる、現在のファイル以外を閉じる
+  5.  追加 - ツールバーのブックマークボタン
+  6.  追加 - ファイル内検索、オプションダイアログでエンコーディング エイリアスに対応
+  7.  追加 - 標準ウィンドウサイズを常に保存/復元 (UNIX OS のように) 
+  8.  改良 - 構文タイトルのローカライゼーション
+  9.  修正 - 空のファイル保存時のクラッシュ
+  10. 修正 - 最大行長 \< 100 および検索テキスト履歴が空でない時に検索ダイアログを開こうとした際の不具合
+  11. 修正 - wxMEdit 起動直後、検索置換テキスト履歴をパージする際のクラッシュ
+  12. 修正 -  構文タイプを手動で変更して保存する時に常にリセットされていた不具合
+  13. 更新 - wxmedit.desktop 翻訳
   14. 更新 - 簡体字中国語翻訳
   15. 更新 - 繁体字中国語翻訳 by Vincent_TW.
   16. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
