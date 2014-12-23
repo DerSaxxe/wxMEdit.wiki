@@ -53,19 +53,19 @@
 -->
 ## 更動記錄
 ### 2.9.9
-  1.  added right-click context menu for each tab.
-  2.  added more information for Word Count Dialog.
-  3.  added new feature: close files under given folder.
-  4.  added new features: close to the left/right, close all but this.
-  5.  added bookmark buttons to toolbar.
-  6.  added encoding aliases support for Find-in-Files Dialog and Options Dialog.
-  7.  added always saving & restoring normalize window size support for UNIX like OS.
-  8.  improved localization for syntax title.
-  9.  fixed crash when saving a empty file.
-  10. fixed crash when opening Find Dialog with max line length \< 100 and find-text history not empty.
-  11. fixed crash when purging find/replace-text history immediately after wxMEdit start.
-  12. fixed that syntax type is always reset on saving even manually changed.
-  13. updated translations of wxmedit.desktop.
+  1.  分頁上增加右鍵功能表。
+  2.  字數統計對話框增加更多資訊。
+  3.  增加新功能：關閉指定資料夾下的檔案。
+  4.  增加新功能：關閉左/右側所有分頁，關閉所有其它分頁。
+  5.  工具列上增加書籤操作圖示。
+  6.  多檔案尋找對話框及選項對話框增加編碼別名支援。
+  7.  類 UNIX 系統增加總是儲存/恢復視窗的一般大小支援。
+  8.  改進語法名稱的本地化翻譯。
+  9.  修正儲存空檔案當掉問題。
+  10. 修正當最大行長設定小於 100 且尋找文字歷史紀錄非空時開啟尋找對話框當掉問題。
+  11. 修正執行 wxMEdit 後立即清除尋找/取代文字歷史紀錄時當掉問題。
+  12. 修正即便人為選擇了語法類型，儲存檔案時還總會重設問題。
+  13. 更新 wxmedit.desktop 各語言翻譯。
   14. 更新簡體中文翻譯。
   15. 更新繁體中文翻譯（Vincent_TW）。
   16. 更新西班牙文翻譯（Carlos Sanchez \<carlos1994sanchez[at]gmail.com>）。
@@ -73,8 +73,8 @@
   18. 其它小修改及問題修正。
 
 ### 2.9.8
-  1.  增加是否在十六進位編輯區域貼上為十六進位字串的更多選擇。
-  2.  增加新功能：在十六進位編輯區域覆蓋貼上。
+  1.  增加是否在十六進位元編輯區域貼上為十六進位元字串的更多選擇。
+  2.  增加新功能：在十六進位元編輯區域覆蓋貼上。
   3.  增加更多常用編碼別名並在編碼轉換對話框中顯示。
   4.  開啟首頁或下載頁時，增加本地化支援。
   5.  增加 zh_HK、zh_MO、zh_SG 和 zh 中文翻譯支援。
@@ -104,7 +104,7 @@
   10. 增加 FreeBASIC 語法檔案。
   11. 增加編碼分組。
   12. 增加各歷史紀錄清除支援。
-  13. 增加十六進位區複製行為的更多選擇並增加到選項對話框。
+  13. 增加十六進位元區複製行為的更多選擇並增加到選項對話框。
   14. 增加俄文翻譯（Shamil Bikineyev \<shamilbi[at]gmail.com>）。
   15. 改善 Windows 下最大化功能（由 Gogo 開發）。
   16. 改善 Windows 下系統整合功能。

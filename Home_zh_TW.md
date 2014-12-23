@@ -3,13 +3,13 @@
   * wxMEdit 是一個用 C++、wxWidgets 實現的跨平台的文字/十六進位編輯器。
   * wxMEdit 是已停止開發的 [MadEdit](http://sourceforge.net/projects/madedit/) 的改進版。
   * wxMEdit 可進行文字編輯/列編輯/十六進位編輯。另外支援實用功能如：如書籤、語法高亮度、編碼辨識和轉換、自動換行、字數統計及自動更新等。
-  * wxMEdit 不只在文字/列模式中支援各常用編碼（UTF-8/16/32、ISO-8859-x、CP125x、KOI8、GB18030、Big5……），在十六進位模式中也支援。
+  * wxMEdit 不只在文字/列模式下支援各常用編碼（UTF-8/16/32、ISO-8859-x、CP125x、KOI8、GB18030、Big5……），在十六進位模式下也支援。
   * 本項目旨在提供一個持續維護、有 bug 修護、功能改善及重構的文字/十六進位編輯器。
 
 ## 相對 MadEdit 0.2.9 主要更動
   * 新增自動更新檢測功能。
   * 新增書籤功能。
-  * Added right-click context menu for each tab.
+  * 新增分頁右鍵功能表。
   * 新增歷史紀錄清除功能。
   * 新增三點選擇一行功能。
   * 新增 FreeBASIC 語法支援。
