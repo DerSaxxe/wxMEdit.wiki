@@ -15,7 +15,7 @@
 
 | Sistema Operativo            | Arquitectura    | Paquete |
 |------------------------------|-----------------|---------|
-| Windows                      | i386/amd64      | [wxMEdit-2.9.9-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9-win32-bin.7z) |
+| Windows                      | i386/amd64      | [wxMEdit-2.9.9_ESUpdate-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9_ESUpdate-win32-bin.7z) |
 | Debian 6                     | i386            | [wxmedit_2.9.9-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_i386-icu44.deb) |
 | Debian 6                     | amd64           | [wxmedit_2.9.9-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_amd64-icu44.deb) |
 | Debian 7 / Ubuntu 12-13      | mipsel          | [wxmedit_2.9.9-1_mipsel-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_mipsel-icu48.deb) |
@@ -35,8 +35,8 @@
 | FreeBSD 9                    | amd64           | [wxmedit-2.9.9-amd64-icu53-fb93.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-amd64-icu53-fb93.txz) |
 | FreeBSD 10                   | i386            | [wxmedit-2.9.9-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-i386-icu53.txz) |
 | FreeBSD 10                   | amd64           | [wxmedit-2.9.9-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-amd64-icu53.txz) |
-| Mac OS X                     | i386/amd64      | [wxMEdit-2.9.9.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9.tar.gz) y seguir [aquí](https://github.com/hltj/wxMEdit/issues/57) |
-| Otros                        | cualquiera      | [wxMEdit-2.9.9.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9.tar.gz) |
+| Mac OS X                     | i386/amd64      | [wxMEdit-2.9.9_ESUpdate.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9_ESUpdate.tar.gz) y seguir [aquí](https://github.com/hltj/wxMEdit/issues/57) |
+| Otros                        | cualquiera      | [wxMEdit-2.9.9_ESUpdate.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9_ESUpdate.tar.gz) |
 
 <!--wxMEdit para RHEL 5 / CentOS 5 depende de libicu-4.2.1 y libicu-devel-4.2.1. Remi RPMs se puede utilizar:
 
@@ -49,19 +49,19 @@
 -->
 ## Hitorial de cambios
 ### 2.9.9
-  1.  added right-click context menu for each tab.
-  2.  added more information for Word Count Dialog.
-  3.  added new feature: close files under given folder.
-  4.  added new features: close to the left/right, close all but this.
-  5.  added bookmark buttons to toolbar.
-  6.  added encoding aliases support for Find-in-Files Dialog and Options Dialog.
-  7.  added always saving & restoring normalize window size support for UNIX like OS.
-  8.  improved localization for syntax title.
-  9.  fixed crash when saving a empty file.
-  10. fixed crash when opening Find Dialog with max line length \< 100 and find-text history not empty.
-  11. fixed crash when purging find/replace-text history immediately after wxMEdit start.
-  12. fixed that syntax type is always reset on saving even manually changed.
-  13. updated translations of wxmedit.desktop.
+  1.  añadido menú contextual del botón derecho para cada pestaña.
+  2.  añadida más información para el Diálogo Contar Palabras.
+  3.  añadida nueva característica: cerrar archivos en la carpeta dada.
+  4.  añadida nuevas características: cerrar a la izquierda/derecha, cerrar de todo pero este.
+  5.  añadido botones de marcadores a la barra de herramientas.
+  6.  añadido soporte de alias de codificación para los diálogos Buscar-en-Archivos y Opciones.
+  7.  añadido guardar siempre & restaurar tamaño de ventana normalizado soporte para sistemas como UNIX.
+  8.  mejorada localización por título de sintaxis.
+  9.  corregidoel fallo al guardar un archivo vacío.
+  10. corregido fallo al abrir Diálogo Buscar con una longitud de línea máxima \< 100 y buscar-texto historial no vacío.
+  11. corregido fallo cuando se purgaba historial buscar/reemplazar-texto inmediamente despues de iniciar wxMEdit.
+  12. corregido tipo de sintaxis que siempre se reinicia al guardarse, incluso cambiado manualmente.
+  13. traducciones actualizadas de wxmedit.desktop.
   14. actualizada traducción al Chino Simplificado.
   15. actualizada traducción al Chino Tradicional por Vincent_TW.
   16. actualizada traducción al Español por Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.

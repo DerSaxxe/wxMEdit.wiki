@@ -5,7 +5,7 @@
 |-------------------|--------------------------------------------|
 | JiaYanwei         | Mantenedor actual de wxMEdit               |
 | Alston Chen       | Creador de MadEdit                         |
-| Tilt              | Traducción al japonés                      |
+| Tilt              | Traducción al Japonés                      |
 | Angelo Contardi   | Traducción al Italiano                     |
 | Carlos Sánchez    | Traducción al Español                      |
 | Denir Li          | Traducción al Chino Tradicional            |
