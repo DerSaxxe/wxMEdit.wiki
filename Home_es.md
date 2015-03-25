@@ -1,4 +1,4 @@
-**[简体中文](Home_zh_CN) [正體中文](Home_zh_TW) [English](/hltj/wxMEdit/wiki) [日本語](Home_ja_JP)**
+**[简体中文](Home_zh_CN) [正體中文](Home_zh_TW) [English](/hltj/wxMEdit/wiki) [日本語](Home_ja_JP) [Deutsch](Home_de_DE)**
 ## wxMEdit
   * wxMEdit es un Editor Texto/Hexadecimal multiplataforma escrito en C++ & wxWidgets.
   * wxMEdit es una versión mejorada de [MadEdit](http://sourceforge.net/projects/madedit/) que ha sido descontinuado.
