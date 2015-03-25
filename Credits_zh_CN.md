@@ -1,5 +1,5 @@
 <!-- vim: set ambw=single: -->
-**[正體中文](Credits_zh_TW) [English](Credits) [Español](Credits_es) [日本語](Credits_ja_JP)**
+**[正體中文](Credits_zh_TW) [English](Credits) [Español](Credits_es) [日本語](Credits_ja_JP) [Deutsch](Credits_de_DE)**
 
 |                   |                            |
 |-------------------|----------------------------|
@@ -11,6 +11,7 @@
 | Denir Li          | 繁体中文翻译               |
 | Vincent_TW        | 繁体中文翻译               |
 | Shamil Bikineyev  | 俄文翻译                   |
+| Ronny Steiner     | 德文翻译                   |
 | hobbyscripter     | wxMEdit/MadEdit 补丁提交者 |
 | Huaren Zhong      | wxMEdit/MadEdit 补丁提交者 |
 | Gospodin Gyurov   | wxMEdit/MadEdit 补丁提交者 |
