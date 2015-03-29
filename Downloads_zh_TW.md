@@ -1,4 +1,4 @@
-**[简体中文](Downloads_zh_CN) [English](Downloads) [Español](Downloads_es) [日本語](Downloads_ja_JP) [Deutsch](Downloads_de_DE)**
+**[简体中文](Downloads_zh_CN) [Deutsch](Downloads_de_DE) [English](Downloads) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
 # 下載
 <!--## 預發佈版
 **最新的預發佈版：2.9.8.3。**
