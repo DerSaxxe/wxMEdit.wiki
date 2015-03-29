@@ -1,5 +1,5 @@
 <!-- vim: set ambw=single: -->
-**[正體中文](Credits_zh_TW) [English](Credits) [Español](Credits_es) [日本語](Credits_ja_JP) [Deutsch](Credits_de_DE)**
+**[正體中文](Credits_zh_TW) [Deutsch](Credits_de_DE) [English](Credits) [Español](Credits_es) [日本語](Credits_ja_JP)**
 
 |                   |                            |
 |-------------------|----------------------------|

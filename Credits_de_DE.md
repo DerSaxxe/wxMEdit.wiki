@@ -17,5 +17,5 @@
 | Gospodin Gyurov   | Patch-Übermittler wxMEdit/MadEdit   |
 | cfreeer           | Patch-Übermittler wxMEdit/MadEdit   |
 | Nagy Gabor        | Patch-Übermittler wxMEdit/MadEdit   |
-| codestation       | Ersteller des AUR-Paketes           |
-| Michał Ziąbkowski | Ersteller des Gentoo-Paketes        |
+| codestation       | Ersteller des AUR-Paketes wxmedit   |
+| Michał Ziąbkowski | Ersteller des Gentoo-Paketes wxmedit|
