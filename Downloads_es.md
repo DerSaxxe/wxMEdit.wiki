@@ -1,4 +1,4 @@
-**[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [English](Downloads) [日本語](Downloads_ja_JP)**
+**[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [English](Downloads) [日本語](Downloads_ja_JP) [Deutsch](Downloads_de_DE)**
 # Descargas
 <!--## Version preliminar
 **La versión preliminar más reciente es: 2.9.8.3 .**
