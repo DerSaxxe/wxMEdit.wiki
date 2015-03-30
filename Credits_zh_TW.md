@@ -11,7 +11,7 @@
 | Denir Li          | 繁體中文翻譯               |
 | Vincent_TW        | 繁體中文翻譯               |
 | Shamil Bikineyev  | 俄文翻譯                   |
-| Ronny Steiner     | 德文翻译                   |
+| Ronny Steiner     | 德文翻譯                   |
 | hobbyscripter     | wxMEdit/MadEdit 補綴送出者 |
 | Huaren Zhong      | wxMEdit/MadEdit 補綴送出者 |
 | Gospodin Gyurov   | wxMEdit/MadEdit 補綴送出者 |
