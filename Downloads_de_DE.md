@@ -9,7 +9,7 @@
 | Andere           | andere       | [wxMEdit-2.9.9.2.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.2/wxMEdit-2.9.9.2.tar.gz) |
 
 ## Offizielle Version
-**Die aktuelle Version ist: 2.9.9 .**
+**Die aktuelle Version ist: 2.9.9**
 
 | Betriebssystem               | Architektur     | Paket   |
 |------------------------------|-----------------|---------|
@@ -47,7 +47,7 @@
 -->
 ## Changelog
 ### 2.9.9.2
-  1.  neu: Anzeige/Druck von Lesezeichen unabhä von der Zeilennummer
+  1.  neu: Anzeige/Druck von Lesezeichen unabhängig von der Zeilennummer
   2.  verbessert: Aussehen der Lesezeichen bei der Anzeige und beim Druck
   3.  verbessert: Tabulator und Dateiende-Zeichen, bessere Unterscheidung zwischen Tabulator und Leerzeichen
   4.  beseitigt: zu wenige Zeichen in einer Zeile bei einigen Wortumbruch-Einstellungen
@@ -76,7 +76,7 @@
   17. aktualisiert: Übersetzung Japanisch von Tilt \<tiltstr[at]gmail.com>
   18. andere kleine Änderungen und Fehlerbehebungen
 
-See [ChangeLog](https://github.com/hltj/wxMEdit/blob/master/ChangeLog) for more changes.
+Weitere Änderungen siehe [ChangeLog](https://github.com/hltj/wxMEdit/blob/master/ChangeLog)
 
-## Other Downloads
-More releases and other files at [SourceForge](http://sourceforge.net/projects/wxmedit/files/).
+## Andere Downloads
+Mehr Releases und Dateien bei [SourceForge](http://sourceforge.net/projects/wxmedit/files/)
