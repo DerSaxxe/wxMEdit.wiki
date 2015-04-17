@@ -12,6 +12,7 @@
 | Vincent_TW        | Übersetzer für Tradit. Chinesisch   |
 | Shamil Bikineyev  | Übersetzer für Russisch             |
 | Ronny Steiner     | Übersetzer für Deutsch              |
+| Adam Massalski    | Übersetzer für Polnisch             |
 | hobbyscripter     | Patch-Übermittler wxMEdit/MadEdit   |
 | Huaren Zhong      | Patch-Übermittler wxMEdit/MadEdit   |
 | Gospodin Gyurov   | Patch-Übermittler wxMEdit/MadEdit   |

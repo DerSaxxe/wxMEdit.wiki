@@ -49,18 +49,18 @@
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## Changelog
-### 2.9.9.2
+### 2.9.9.3
   1.  neu: Anzeige/Druck von Lesezeichen unabhängig von der Zeilennummer
-  2.  added a option whether enable dot matching new-line in regular expression.
-  3.  added a feature that show searching message in status bar when Search/Replace Dialog is invisible.
+  2.  neu: Option zum Einschließen von Zeilenumbrüchen bei Verwendung des Punktes in regulären Ausdrücken
+  3.  neu: Suchbenachrichtigung in der Statuszeile, wenn der Suchen-/Ersetzen-Dialog nicht sichtbar ist
   4.  verbessert: Aussehen der Lesezeichen bei der Anzeige und beim Druck
   5.  verbessert: Tabulator und Dateiende-Zeichen, bessere Unterscheidung zwischen Tabulator und Leerzeichen
   6.  beseitigt: zu wenige Zeichen in einer Zeile bei einigen Wortumbruch-Einstellungen
   7.  beseitigt: Breite der Elementenliste in den Einstellungen der Syntax-Hervorhebung wurden nicht aktualisiert bei Größenänderung
-  8.  fixed not responding when counting/replacing-all any zero-length assertions.
+  8.  beseitigt: keine Reaktion beim Zählen/Ersetzen...
   9.  aktualisiert: Unicode block descriptions für Unicode 7.0 (benötigt ICU 54 oder höher)
-  10. added German translation by Ronny Steiner \<post[at]sirsteiner.de>.
-  11. added Polish translation by Adam Massalski \<massaada[at]wp.pl>.
+  10. neu: Übersetzung Deutsch von Ronny Steiner \<post[at]sirsteiner.de>.
+  11. neu: Übersetzung Polnisch von Adam Massalski \<massaada[at]wp.pl>.
   12. aktualisiert: Übersetzung Japanisch von Tilt \<tiltstr[at]gmail.com>
   13. aktualisiert: Übersetzung Vereinfachtes Chinesisch
   14. andere kleine Änderungen und Fehlerbeseitigungen
@@ -71,7 +71,7 @@
   3.  neu: schließen von Dateien eines bestimmten Verzeichnisses
   4.  neu: schließen links/rechts und alle außer der aktuellen Datei
   5.  neu: Lesezeichen-Button in der Werkzeugleiste
-  6.  neu:  encoding aliases support for Find-in-Files Dialog and Options Dialog.
+  6.  neu: encoding aliases support for Find-in-Files Dialog and Options Dialog.
   7.  neu: speichern und wiederherstellen der normalen Fenstergröße für UNIX-ähnliche Betriebssysteme
   8.  verbessert: Lokalisierung des Syntax Titels
   9.  beseitigt: Absturz beim Speichern einer leeren Datei
@@ -86,24 +86,25 @@
   18. andere kleine Änderungen und Fehlerbehebungen
 
 ### 2.9.8
-  1.  added more choices for whether pasting as hex-string in hex-area when editing in hex-mode.
-  2.  added new feature: Paste with Overwriting in Hex Area.
-  3.  added more common used encoding aliases and show them in Encoding Conversion Dialog.
-  4.  added localization support when open homepage and downloads page.
-  5.  added Chinese translations support for zh_HK, zh_MO, zh_SG and zh.
-  6.  added an option to place configuration files into %APPDATA% directory under Windows.
-  7.  made default window size bigger.
+  1.  neu: mehr Möglichkeiten beim Einfügen als Hex-String im Hex-Bereich beim Editieren im Hex-Modus.
+  2.  neu: Einfügen mit Überschreiben im Hex-Bereich
+  3.  neu: mehr gebräuchliche Codierungsaliase und deren Anzeige im Codierung-umwandeln-Dialog
+  4.  neu: Unterstützung der Lokalisierung beim Öffnen der Homepage und Download-Seite
+  5.  neu: Chinesische Sprachunterstützung für zh_HK, zh_MO, zh_SG und zh
+  6.  neu: Option zum Abspeichern der Konfigurationsdateien in das %APPDATA%-Verzeichnis unter Windows
+  7.  geändert: Standard-Fenstergröße vergrößert
   8.  made manual update checking asynchronously as same as automatic update checking.
-  9.  improved encoding groups.
-  10. fixed bugs detected by clang-analyzer.
-  11. fixed memory leak warning when debugging finished under Windows.
-  12. updated FreeBSD packaging that switched to pkgng via ports.
-  13. updated Simplified Chinese translation.
-  14. updated Traditional Chinese translation by Vincent_TW.
-  15. updated Spanish translation by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
-  16. updated Japanese translation by Tilt \<tiltstr[at]gmail.com>.
-  17. other minor changes and bug fixes.
-Weitere Änderungen siehe [ChangeLog](https://github.com/hltj/wxMEdit/blob/master/ChangeLog)
+  9.  verbessert: Codierungsgruppen
+  10. beseitigt: Fehler, die von clang-analyzer entdeckt wurden
+  11. beseitigt: Speicherleck-Warnung, wenn das Debuggen unter Windows beendet wurde
+  12. aktualisiert: FreeBSD Paketerstellung, da die Umstellung auf pkgng über ports erfolgte
+  13. aktualisiert: Übersetzung Vereinfachtes Chinesisch
+  14. aktualisiert: Übersetzung Traditionelles Chinesisch von Vincent_TW
+  15. aktualisiert: Übersetzung Spanisch von Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  16. aktualisiert: Übersetzung Japanisch von Tilt \<tiltstr[at]gmail.com>.
+  17. andere kleine Änderungen und Fehlerbehebungen
+
+  Weitere Änderungen siehe [ChangeLog](https://github.com/hltj/wxMEdit/blob/master/ChangeLog)
 
 ## Andere Downloads
 Mehr Releases und Dateien bei [SourceForge](http://sourceforge.net/projects/wxmedit/files/)
