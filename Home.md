@@ -28,6 +28,8 @@
   * Updated translations.
     * Added Spanish translation.
     * Added Russian translation.
+    * Added German translation.
+    * Added Polish translation.
     * Updated Simplified Chinese, Traditional Chinese and Japanese translations.
   * Fixed many crashes and other bugs.
   * Improved build and packaging configurations.

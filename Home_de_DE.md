@@ -28,6 +28,8 @@
   * Übersetzungen aktualisiert
     * neu: Spanisch
     * neu: Russisch
+    * neu: Deutsch
+    * neu: Polnisch
     * aktualisiert: Vereinfachtes Chinesisch, Traditionelles Chinesisch, Japanisch
   * beseitigt: viele Abstürze und andere Fehler
   * verbessert: Konfiguration der Paketerstellung (Build-Prozess)

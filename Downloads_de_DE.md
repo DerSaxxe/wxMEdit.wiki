@@ -1,19 +1,22 @@
 **[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [English](Downloads) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
 # Downloads
-## Vorabversion
-**Die letzte Vorabversion ist: 2.9.9.2**
+<!--## Vorabversion
+**Die letzte Vorabversion ist: 2.9.9.3**
 
 | Betriebssystem   | Architektur  | Paket   |
 |------------------|--------------|---------|
-| Windows          | i386/amd64   | [wxMEdit-2.9.9.2-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.2/wxMEdit-2.9.9.2-win32-bin.7z) |
-| Andere           | andere       | [wxMEdit-2.9.9.2.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.2/wxMEdit-2.9.9.2.tar.gz) |
-
+| Windows          | i386/amd64   | [wxMEdit-2.9.9.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3-win32-bin.7z) |
+| Andere           | andere       | [wxMEdit-2.9.9.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3.tar.gz) |
+-->
 ## Offizielle Version
 **Die aktuelle Version ist: 2.9.9**
 
 | Betriebssystem               | Architektur     | Paket   |
 |------------------------------|-----------------|---------|
 | Windows                      | i386/amd64      | [wxMEdit-2.9.9-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9-win32-bin.7z) |
+| Archlinux                    | jede            | https://secure.gitorious.org/roslin/roslin/source/app-text/wxmedit |
+| Archlinux                    | jede            | https://aur.archlinux.org/packages/wxmedit/ |
+| Gentoo                       | jede            | http://gpo.zugaina.org/app-text/wxmedit |
 | Debian 6                     | i386            | [wxmedit_2.9.9-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_i386-icu44.deb) |
 | Debian 6                     | amd64           | [wxmedit_2.9.9-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_amd64-icu44.deb) |
 | Debian 7 / Ubuntu 12-13      | mipsel          | [wxmedit_2.9.9-1_mipsel-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_mipsel-icu48.deb) |
@@ -48,13 +51,19 @@
 ## Changelog
 ### 2.9.9.2
   1.  neu: Anzeige/Druck von Lesezeichen unabhängig von der Zeilennummer
-  2.  verbessert: Aussehen der Lesezeichen bei der Anzeige und beim Druck
-  3.  verbessert: Tabulator und Dateiende-Zeichen, bessere Unterscheidung zwischen Tabulator und Leerzeichen
-  4.  beseitigt: zu wenige Zeichen in einer Zeile bei einigen Wortumbruch-Einstellungen
-  5.  beseitigt: Breite der Elementenliste in den Einstellungen der Syntax-Hervorhebung wurden nicht aktualisiert bei Größenänderung
-  6.  aktualisiert: Unicode block descriptions für Unicode 7.0 (benötigt ICU 54 oder höher)
-  7.  aktualisiert: Übersetzung Vereinfachtes Chinesisch
-  8.  andere kleine Änderungen und Fehlerbeseitigungen
+  2.  added a option whether enable dot matching new-line in regular expression.
+  3.  added a feature that show searching message in status bar when Search/Replace Dialog is invisible.
+  4.  verbessert: Aussehen der Lesezeichen bei der Anzeige und beim Druck
+  5.  verbessert: Tabulator und Dateiende-Zeichen, bessere Unterscheidung zwischen Tabulator und Leerzeichen
+  6.  beseitigt: zu wenige Zeichen in einer Zeile bei einigen Wortumbruch-Einstellungen
+  7.  beseitigt: Breite der Elementenliste in den Einstellungen der Syntax-Hervorhebung wurden nicht aktualisiert bei Größenänderung
+  8.  fixed not responding when counting/replacing-all any zero-length assertions.
+  9.  aktualisiert: Unicode block descriptions für Unicode 7.0 (benötigt ICU 54 oder höher)
+  10. added German translation by Ronny Steiner \<post[at]sirsteiner.de>.
+  11. added Polish translation by Adam Massalski \<massaada[at]wp.pl>.
+  12. aktualisiert: Übersetzung Japanisch von Tilt \<tiltstr[at]gmail.com>
+  13. aktualisiert: Übersetzung Vereinfachtes Chinesisch
+  14. andere kleine Änderungen und Fehlerbeseitigungen
 
 ### 2.9.9
   1.  neu: Kontextmenü beim Rechtsklick auf jeden Tab
@@ -76,6 +85,24 @@
   17. aktualisiert: Übersetzung Japanisch von Tilt \<tiltstr[at]gmail.com>
   18. andere kleine Änderungen und Fehlerbehebungen
 
+### 2.9.8
+  1.  added more choices for whether pasting as hex-string in hex-area when editing in hex-mode.
+  2.  added new feature: Paste with Overwriting in Hex Area.
+  3.  added more common used encoding aliases and show them in Encoding Conversion Dialog.
+  4.  added localization support when open homepage and downloads page.
+  5.  added Chinese translations support for zh_HK, zh_MO, zh_SG and zh.
+  6.  added an option to place configuration files into %APPDATA% directory under Windows.
+  7.  made default window size bigger.
+  8.  made manual update checking asynchronously as same as automatic update checking.
+  9.  improved encoding groups.
+  10. fixed bugs detected by clang-analyzer.
+  11. fixed memory leak warning when debugging finished under Windows.
+  12. updated FreeBSD packaging that switched to pkgng via ports.
+  13. updated Simplified Chinese translation.
+  14. updated Traditional Chinese translation by Vincent_TW.
+  15. updated Spanish translation by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  16. updated Japanese translation by Tilt \<tiltstr[at]gmail.com>.
+  17. other minor changes and bug fixes.
 Weitere Änderungen siehe [ChangeLog](https://github.com/hltj/wxMEdit/blob/master/ChangeLog)
 
 ## Andere Downloads

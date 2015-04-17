@@ -1,14 +1,12 @@
 **[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [Deutsch](Downloads_de_DE) [English](Downloads) [Español](Downloads_es)**
 # ダウンロード
 <!--## プレリリース
-**最新のプレリリース: 2.9.8.3 .**
+**最新のプレリリース: 2.9.9.3 .**
 
 | オペレーティング システム | アーキテクチャ | パッケージ |
 |------------------|--------------|---------|
-| Windows          | i386/amd64   | [wxMEdit-2.9.8.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxMEdit-2.9.8.3-win32-bin.7z) |
-| FreeBSD 10.0     | i386         | [wxmedit-2.9.8.3-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxmedit-2.9.8.3-i386-icu53.txz) |
-| FreeBSD 10.0     | amd64        | [wxmedit-2.9.8.3-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxmedit-2.9.8.3-amd64-icu53.txz) |
-| その他            | その他        | [wxMEdit-2.9.8.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxMEdit-2.9.8.3.tar.gz) |
+| Windows          | i386/amd64   | [wxMEdit-2.9.9.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3-win32-bin.7z) |
+| その他           | その他       | [wxMEdit-2.9.9.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3.tar.gz) |
 -->
 ## 最新のリリース
 **現在のバージョン: 2.9.9 .**
@@ -16,6 +14,9 @@
 | オペレーティング システム | アーキテクチャ | パッケージ |
 |------------------------------|-----------------|---------|
 | Windows                      | i386/amd64      | [wxMEdit-2.9.9-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9-win32-bin.7z) |
+| Archlinux                    | any             | https://secure.gitorious.org/roslin/roslin/source/app-text/wxmedit |
+| Archlinux                    | any             | https://aur.archlinux.org/packages/wxmedit/ |
+| Gentoo                       | any             | http://gpo.zugaina.org/app-text/wxmedit |
 | Debian 6                     | i386            | [wxmedit_2.9.9-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_i386-icu44.deb) |
 | Debian 6                     | amd64           | [wxmedit_2.9.9-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_amd64-icu44.deb) |
 | Debian 7 / Ubuntu 12-13      | mipsel          | [wxmedit_2.9.9-1_mipsel-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_mipsel-icu48.deb) |
@@ -48,6 +49,22 @@
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## 更新履歴
+### 2.9.9.3
+  1.  追加 - 行番号毎にブックマークを表示/印刷するオプション.
+  2.  added a option whether enable dot matching new-line in regular expression.
+  3.  added a feature that show searching message in status bar when Search/Replace Dialog is invisible.
+  4.  改良 - ブックマークの表示と印刷に関する動作を改善.
+  5.  改良 - 空白とタブ文字の可読性 (タブ文字、および EOF マーク パターンの改善により).
+  6.  修正 - 特定の折り返し設定で文字数の制限が少なくなっていた問題.
+  7.  修正 - 構文の強調設定ダイアログボックス内で、更新されていない項目のリスト幅.
+  8.  fixed not responding when counting/replacing-all any zero-length assertions.
+  9.  更新 - Unicode ブロックの説明を Unicode 7.0 にアップデート (ICU 54 以上が必要).
+  10. added German translation by Ronny Steiner \<post[at]sirsteiner.de>.
+  11. added Polish translation by Adam Massalski \<massaada[at]wp.pl>.
+  12. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
+  13. 更新 - 簡体字中国語翻訳.
+  14. その他マイナーチェンジとバグ修正.
+
 ### 2.9.9
   1.  追加 - タブ毎の右クリックコンテキストメニュー
   2.  追加 - 単語数カウントダイアログの情報
@@ -64,8 +81,8 @@
   13. 更新 - wxmedit.desktop 翻訳
   14. 更新 - 簡体字中国語翻訳
   15. 更新 - 繁体字中国語翻訳 by Vincent_TW.
-  16. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
-  17. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
+  16. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>
+  17. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>
   18. その他マイナーチェンジとバグ修正.
 
 ### 2.9.8
@@ -86,34 +103,6 @@
   15. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
   16. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
   17. その他マイナーチェンジとバグ修正.
-
-### 2.9.7
-  1.  追加 - アスキーアートに適した新たなエンコーディング "CP437 Variant for ASCII-Art" に対応.
-  2.  追加 - アップデートの自動確認機能.
-  3.  追加 - ブックマークに対応 \[mainly by Gospodin Gyurov (aka Gogo) \<ggurov[at]yahoo.com> ].
-  4.  追加 - 新たなコマンド: 前/次の単語を削除 (by Gogo).
-  5.  追加 - 検索オプション "折り返す".
-  6.  追加 - バージョン情報ダイアログ内 クレジット タブ.
-  7.  追加 - オプションダイアログ内 その他 タブ.
-  8.  追加 - トリプルクリックによる行選択 (mainly by cfreeer \<cfreeer[at]users.sf.net>).
-  9.  追加 - 保存したファイルから構文定義を更新 (mainly by cfreeer).
-  10. 追加 - FreeBASIC 構文定義ファイル.
-  11. 追加 - エンコーディングのグループ化.
-  12. 追加 - 履歴の削除に対応.
-  13. 追加 - オプションダイアログ内 16 進領域でコピーする際の選択肢.
-  14. 追加 - ロシア語翻訳 by Shamil Bikineyev \<shamilbi[at]gmail.com>.
-  15. 改良 - Windows における最大化時の挙動 (by Gogo).
-  16. 改良 - Windows におけるシステムへの統合.
-  17. 改良 - 単語数カウント情報の描画
-  18. 変更 - 別のエディタで次の単語を選択する際の動作.
-  19. 変更 - ダイアログボックス下部バーで表示される 検索/置換 ダイアログボックスの通知メッセージ.
-  20. 修正 - 置き換え時の常時折り返しなし.
-  21. 修正 - Windows 中国語版においてファイル "a b" と "aÀb" を同時に開けなかった不具合.
-  22. 修正 - MadEdit/wxMEdit デバッグ版でマウスキャプチャを失った時、アサーションに失敗する不具合.
-  23. 修正 - wxMEdit/MadEdit でテキスト選択中に切り替えた時の不適切な振る舞い.
-  24. 修正 - ファイルを開き編集領域をクリックした時の更新動作.
-  25. 更新 - 簡体字中国語, 日本語, スペイン語翻訳.
-  26. その他マイナーチェンジとバグ修正.
 
 更に詳細な情報は [更新履歴](https://github.com/hltj/wxMEdit/blob/master/ChangeLog) をご覧ください。
 

@@ -1,14 +1,12 @@
 **[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [Deutsch](Downloads_de_DE) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
 # Downloads
 <!--## Prerelease
-**The lastest prerelease is: 2.9.8.3 .**
+**The lastest prerelease is: 2.9.9.3 .**
 
 | Operating System | Architecture | Package |
 |------------------|--------------|---------|
-| Windows          | i386/amd64   | [wxMEdit-2.9.8.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxMEdit-2.9.8.3-win32-bin.7z) |
-| FreeBSD 10.0     | i386         | [wxmedit-2.9.8.3-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxmedit-2.9.8.3-i386-icu53.txz) |
-| FreeBSD 10.0     | amd64        | [wxmedit-2.9.8.3-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxmedit-2.9.8.3-amd64-icu53.txz) |
-| Other            | other        | [wxMEdit-2.9.8.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxMEdit-2.9.8.3.tar.gz) |
+| Windows          | i386/amd64   | [wxMEdit-2.9.9.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3-win32-bin.7z) |
+| Other            | other        | [wxMEdit-2.9.9.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3.tar.gz) |
 -->
 ## Latest Release
 **The current version is: 2.9.9 .**
@@ -16,6 +14,9 @@
 | Operating System             | Architecture    | Package |
 |------------------------------|-----------------|---------|
 | Windows                      | i386/amd64      | [wxMEdit-2.9.9-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9-win32-bin.7z) |
+| Archlinux                    | any             | https://secure.gitorious.org/roslin/roslin/source/app-text/wxmedit |
+| Archlinux                    | any             | https://aur.archlinux.org/packages/wxmedit/ |
+| Gentoo                       | any             | http://gpo.zugaina.org/app-text/wxmedit |
 | Debian 6                     | i386            | [wxmedit_2.9.9-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_i386-icu44.deb) |
 | Debian 6                     | amd64           | [wxmedit_2.9.9-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_amd64-icu44.deb) |
 | Debian 7 / Ubuntu 12-13      | mipsel          | [wxmedit_2.9.9-1_mipsel-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_mipsel-icu48.deb) |
@@ -48,6 +49,22 @@
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## Change Log
+### 2.9.9.3
+  1.  added new options to display/print bookmark independent of line number.
+  2.  added a option whether enable dot matching new-line in regular expression.
+  3.  added a feature that show searching message in status bar when Search/Replace Dialog is invisible.
+  4.  improved bookmark appearance for displaying and printing.
+  5.  improved Tab and EOF mark pattern, make it easy to distinguish Tab mark from space mark.
+  6.  fixed that there are too few characters limited in a line with certain word wrap settings.
+  7.  fixed that width of list items in Syntax Highlighting Settings Dialog are not updated on resizing.
+  8.  fixed not responding when counting/replacing-all any zero-length assertions.
+  9.  updated Unicode block descriptions for Unicode 7.0 (require ICU 54 or higher).
+  10. added German translation by Ronny Steiner \<post[at]sirsteiner.de>.
+  11. added Polish translation by Adam Massalski \<massaada[at]wp.pl>.
+  12. updated Japanese translation by Tilt \<tiltstr[at]gmail.com>.
+  13. updated Simplified Chinese translation.
+  14. other minor changes and bug fixes.
+
 ### 2.9.9
   1.  added right-click context menu for each tab.
   2.  added more information for Word Count Dialog.
@@ -86,34 +103,6 @@
   15. updated Spanish translation by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
   16. updated Japanese translation by Tilt \<tiltstr[at]gmail.com>.
   17. other minor changes and bug fixes.
-
-### 2.9.7
-  1.  added new encoding "CP437 Variant for ASCII-Art" to support ASCII-Art better.
-  2.  added automatically checking for updates.
-  3.  added bookmark support \[ mainly by Gospodin Gyurov (aka Gogo) \<ggurov[at]yahoo.com> ].
-  4.  added new commands: delete previous/next word (by Gogo).
-  5.  added search option "Wrap around".
-  6.  added Credits tab in About Dialog.
-  7.  added Misc tab in Options Dialog.
-  8.  added selecting a line by triple click (mainly by cfreeer \<cfreeer[at]users.sf.net>).
-  9.  added updating syntax highlighting on saving file (mainly by cfreeer).
-  10. added FreeBASIC syntax file.
-  11. added grouping of encodings.
-  12. added purging histories support.
-  13. added more choices for copying in hex-area and added them into Options Dialog.
-  14. added Russian translation by Shamil Bikineyev \<shamilbi[at]gmail.com>.
-  15. improved maximized behavior under Windows (by Gogo).
-  16. improved system integration under Windows.
-  17. improved display effect of the Word-Count information.
-  18. changed behavior of selecting next word as other editors.
-  19. changed notification messages of Search/Replace Dialog showing in the bottom bar of the dialog.
-  20. fixed always not wrap around when replacing.
-  21. fixed that the files "a b" and "aÀb" cannot be opened simultaneously under Windows Chinese Edition.
-  22. fixed assertion failed with debug version of MadEdit/wxMEdit when mouse capture lost.
-  23. fixed incorrect behavior when switch out from wxMEdit/MadEdit on selecting text.
-  24. fixed incorrect behavior when update an opened file and then click the editing area.
-  25. updated Simplified Chinese, Japanese, Spanish translations.
-  26. other minor changes and bug fixes.
 
 See [ChangeLog](https://github.com/hltj/wxMEdit/blob/master/ChangeLog) for more changes.
 

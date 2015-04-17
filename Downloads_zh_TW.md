@@ -1,21 +1,22 @@
 **[简体中文](Downloads_zh_CN) [Deutsch](Downloads_de_DE) [English](Downloads) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
 # 下載
 <!--## 預發佈版
-**最新的預發佈版：2.9.8.3。**
+**最新的預發佈版：2.9.9.3。**
 
-| 作業系統          | 體系結構      | 套件 |
-|------------------|--------------|----|
-| Windows          | i386/amd64   | [wxMEdit-2.9.8.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxMEdit-2.9.8.3-win32-bin.7z) |
-| FreeBSD 10.0     | i386         | [wxmedit-2.9.8.3-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxmedit-2.9.8.3-i386-icu53.txz) |
-| FreeBSD 10.0     | amd64        | [wxmedit-2.9.8.3-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxmedit-2.9.8.3-amd64-icu53.txz) |
-| Other            | other        | [wxMEdit-2.9.8.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.8.3/wxMEdit-2.9.8.3.tar.gz) |
+| 作業系統         | 體系結構     | 套件 |
+|------------------|--------------|------|
+| Windows          | i386/amd64   | [wxMEdit-2.9.9.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3-win32-bin.7z) |
+| Other            | other        | [wxMEdit-2.9.9.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3.tar.gz) |
 -->
 ##最新發佈版
 **目前版本：2.9.9。**
 
-| 作業系統                      | 體系結構         | 套件 |
-|------------------------------|-----------------|----|
+| 作業系統                     | 體系結構        | 套件 |
+|------------------------------|-----------------|------|
 | Windows                      | i386/amd64      | [wxMEdit-2.9.9-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9-win32-bin.7z) |
+| Archlinux                    | any             | https://secure.gitorious.org/roslin/roslin/source/app-text/wxmedit |
+| Archlinux                    | any             | https://aur.archlinux.org/packages/wxmedit/ |
+| Gentoo                       | any             | http://gpo.zugaina.org/app-text/wxmedit |
 | Debian 6                     | i386            | [wxmedit_2.9.9-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_i386-icu44.deb) |
 | Debian 6                     | amd64           | [wxmedit_2.9.9-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_amd64-icu44.deb) |
 | Debian 7 / Ubuntu 12-13      | mipsel          | [wxmedit_2.9.9-1_mipsel-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_mipsel-icu48.deb) |
@@ -40,14 +41,30 @@
 
 <!--用於 RHEL 5 / CentOS 5 的 wxMEdit 依賴於 libicu-4.2.1 和 libicu-devel-4.2.1。可以用 Remi RPM 套件：
 
-| 作業系統          | 體系結構      | 套件 |
-|------------------|--------------|----|
+| 作業系統         | 體系結構     | 套件 |
+|------------------|--------------|------|
 | RHEL 5/CentOS 5  | i386         | [libicu-4.2.1-9.1.el5.remi.i386.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/i386/libicu-4.2.1-9.1.el5.remi.i386.rpm) |
 | RHEL 5/CentOS 5  | i386         | [libicu-devel-4.2.1-9.1.el5.remi.i386.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/i386/libicu-devel-4.2.1-9.1.el5.remi.i386.rpm) |
 | RHEL 5/CentOS 5  | amd64        | [libicu-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-4.2.1-9.1.el5.remi.x86_64.rpm) |
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## 更動記錄
+### 2.9.9.3
+  1.  added new options to display/print bookmark independent of line number.
+  2.  added a option whether enable dot matching new-line in regular expression.
+  3.  added a feature that show searching message in status bar when Search/Replace Dialog is invisible.
+  4.  improved bookmark appearance for displaying and printing.
+  5.  improved Tab and EOF mark pattern, make it easy to distinguish Tab mark from space mark.
+  6.  fixed that there are too few characters limited in a line with certain word wrap settings.
+  7.  fixed that width of list items in Syntax Highlighting Settings Dialog are not updated on resizing.
+  8.  fixed not responding when counting/replacing-all any zero-length assertions.
+  9.  updated Unicode block descriptions for Unicode 7.0 (require ICU 54 or higher).
+  10. 增加德文翻譯（Ronny Steiner \<post[at]sirsteiner.de>）。
+  11. 增加波蘭文翻譯（Adam Massalski \<massaada[at]wp.pl>）。
+  12. 更新日文翻譯（Tilt \<tiltstr[at]gmail.com>）。
+  13. 更新簡體中文翻譯。
+  14. 其它小修改及問題修正。
+
 ### 2.9.9
   1.  分頁上增加右鍵功能表。
   2.  字數統計對話框增加更多資訊。
@@ -86,34 +103,6 @@
   15. 更新西班牙文翻譯（Carlos Sanchez \<carlos1994sanchez[at]gmail.com>）。
   16. 更新日文翻譯（Tilt \<tiltstr[at]gmail.com>）。
   17. 其它小修改及問題修正。
-
-### 2.9.7
-  1.  增加新編碼「用於 ASCII 藝術的 CP437 變體」以更好支援 ASCII 藝術。
-  2.  增加自動更新檢測功能。
-  3.  增加書籤功能〔主要由 Gospodin Gyurov（即 Gogo） \<ggurov[at]yahoo.com> 開發〕。
-  4.  增加新命令：刪除前一字/後一字（由 Gogo開發）。
-  5.  增加尋找選項「循環尋找」。
-  6.  關於對話框增加致謝標籤。
-  7.  選項對話框增加雜項標籤。
-  8.  增加三點選擇一行功能（主要由 cfreeer \<cfreeer[at]users.sf.net> 開發）。
-  9.  增加儲存檔案時更新語法高亮度功能（主要由 cfreeer 開發）。
-  10. 增加 FreeBASIC 語法檔案。
-  11. 增加編碼分組。
-  12. 增加各歷史紀錄清除支援。
-  13. 增加十六進位元區複製行為的更多選擇並增加到選項對話框。
-  14. 增加俄文翻譯（Shamil Bikineyev \<shamilbi[at]gmail.com>）。
-  15. 改善 Windows 下最大化功能（由 Gogo 開發）。
-  16. 改善 Windows 下系統整合功能。
-  17. 改善字數統計資訊的顯示效果。
-  18. 變更選擇下一字行為，同其它編輯器。
-  19. 變更尋找/取代對話框通知訊息到該對話框的下方。
-  20. 修正取代時不會循環尋找的問題。
-  21. 修正中文版 Windows 下不能同時開啟檔案「a b」和「aAb」的問題。
-  22. 修正當 debug 版 MadEdit/wxMEdit 失去滑鼠取得時斷言錯誤的問題。
-  23. 修正當正在選擇文字時從 wxMEdit/MadEdit 切出導致的錯誤行為問題。
-  24. 修正當檔案從外部更新後單按編輯區導致錯誤行為的問題。
-  25. 更新簡體中文、日文、西班牙文翻譯。
-  26. 其它小修改及問題修正。
 
 更多更動參考[更動記錄](https://github.com/hltj/wxMEdit/blob/master/ChangeLog)。
 
