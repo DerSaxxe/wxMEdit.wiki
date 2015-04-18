@@ -51,16 +51,16 @@
 ## 更新履歴
 ### 2.9.9.3
   1.  追加 - 行番号毎にブックマークを表示/印刷するオプション.
-  2.  added a option whether enable dot matching new-line in regular expression.
-  3.  added a feature that show searching message in status bar when Search/Replace Dialog is invisible.
+  2.  追加 - 正規表現で改行のドット一致を有効にするオプション.
+  3.  追加 - 検索/置換ダイアログが可視状態でない時、ステータスバーに検索メッセージを表示する機能
   4.  改良 - ブックマークの表示と印刷に関する動作を改善.
   5.  改良 - 空白とタブ文字の可読性 (タブ文字、および EOF マーク パターンの改善により).
   6.  修正 - 特定の折り返し設定で文字数の制限が少なくなっていた問題.
   7.  修正 - 構文の強調設定ダイアログボックス内で、更新されていない項目のリスト幅.
-  8.  fixed not responding when counting/replacing-all any zero-length assertions.
+  8.  修正 - 任意のゼロ長アサーションでカウント/すべて置換を実行した時の無応答
   9.  更新 - Unicode ブロックの説明を Unicode 7.0 にアップデート (ICU 54 以上が必要).
-  10. added German translation by Ronny Steiner \<post[at]sirsteiner.de>.
-  11. added Polish translation by Adam Massalski \<massaada[at]wp.pl>.
+  10. 追加 - ドイツ語翻訳 by Ronny Steiner \<post[at]sirsteiner.de>.
+  11. 追加 -  ポーランド語翻訳 by Adam Massalski \<massaada[at]wp.pl>.
   12. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
   13. 更新 - 簡体字中国語翻訳.
   14. その他マイナーチェンジとバグ修正.
