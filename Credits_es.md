@@ -1,5 +1,5 @@
 <!-- vim: set ambw=single: -->
-**[简体中文](Credits_zh_CN) [正體中文](Credits_zh_TW) [Deutsch](Credits_de_DE) [English](Credits) [日本語](Credits_ja_JP)**
+**[简体中文](Credits_zh_CN) [正體中文](Credits_zh_TW) [Deutsch](Credits_de_DE) [English](Credits) [日本語](Credits_ja_JP) [polski](Credits_pl_PL)**
 
 |                   |                                            |
 |-------------------|--------------------------------------------|
@@ -12,6 +12,7 @@
 | Vincent_TW        | Traducción al Chino Tradicional            |
 | Shamil Bikineyev  | Traducción al Ruso                         |
 | Ronny Steiner     | Traducción al Alemán                       |
+| Adam Massalski    | Traducción al Polaco                       |
 | hobbyscripter     | Presentador de parche para wxMEdit/MadEdit |
 | Huaren Zhong      | Presentador de parche para wxMEdit/MadEdit |
 | Gospodin Gyurov   | Presentador de parche para wxMEdit/MadEdit |
