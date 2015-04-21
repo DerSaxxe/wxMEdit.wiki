@@ -1,13 +1,13 @@
 **[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [Deutsch](Downloads_de_DE) [English](Downloads) [Español](Downloads_es)**
 # ダウンロード
-<!--## プレリリース
+## プレリリース
 **最新のプレリリース: 2.9.9.3 .**
 
 | オペレーティング システム | アーキテクチャ | パッケージ |
 |------------------|--------------|---------|
 | Windows          | i386/amd64   | [wxMEdit-2.9.9.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3-win32-bin.7z) |
 | その他           | その他       | [wxMEdit-2.9.9.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3.tar.gz) |
--->
+
 ## 最新のリリース
 **現在のバージョン: 2.9.9 .**
 

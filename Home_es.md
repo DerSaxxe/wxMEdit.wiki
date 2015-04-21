@@ -28,8 +28,8 @@
   * Traducciones actualizadas.
     * Añadida traducción al Español.
     * Añadida traducción al Ruso.
-    * Añadida traducción al alemán.
-    * Añadida traducción al polaco.
+    * Añadida traducción al Alemán.
+    * Añadida traducción al Polaco.
     * Actualizado Chino Simplificado, Chino Tradicional y traducciones Japonesas.
   * Solucionados muchos problemas y otros errores.
   * Mejora de contrucción y configuraciones de enpaquetado.

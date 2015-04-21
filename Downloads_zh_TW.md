@@ -1,13 +1,13 @@
 **[简体中文](Downloads_zh_CN) [Deutsch](Downloads_de_DE) [English](Downloads) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
 # 下載
-<!--## 預發佈版
+## 預發佈版
 **最新的預發佈版：2.9.9.3。**
 
 | 作業系統         | 體系結構     | 套件 |
 |------------------|--------------|------|
 | Windows          | i386/amd64   | [wxMEdit-2.9.9.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3-win32-bin.7z) |
 | Other            | other        | [wxMEdit-2.9.9.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3.tar.gz) |
--->
+
 ##最新發佈版
 **目前版本：2.9.9。**
 

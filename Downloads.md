@@ -1,13 +1,13 @@
 **[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [Deutsch](Downloads_de_DE) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
 # Downloads
-<!--## Prerelease
+## Prerelease
 **The lastest prerelease is: 2.9.9.3 .**
 
 | Operating System | Architecture | Package |
 |------------------|--------------|---------|
 | Windows          | i386/amd64   | [wxMEdit-2.9.9.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3-win32-bin.7z) |
 | Other            | other        | [wxMEdit-2.9.9.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3.tar.gz) |
--->
+
 ## Latest Release
 **The current version is: 2.9.9 .**
 
