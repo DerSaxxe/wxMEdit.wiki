@@ -1,4 +1,6 @@
-**[简体中文](Home_zh_CN) [正體中文](Home_zh_TW) [Deutsch](Home_de_DE) [Español](Home_es) [日本語](Home_ja_JP)**
+<!-- vim: set ambw=single: -->
+<!-- order by Language Name in English -->
+**[简体中文](Home_zh_CN) [正體中文](Home_zh_TW) English [Deutsch](Home_de_DE) [日本語](Home_ja_JP) [Español](Home_es)**
 ## wxMEdit
   * wxMEdit is a cross-platform Text/Hex Editor written in C++ & wxWidgets.
   * wxMEdit is an improved version of [MadEdit](http://sourceforge.net/projects/madedit/) which has been discontinued.

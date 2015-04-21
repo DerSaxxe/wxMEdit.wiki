@@ -1,4 +1,6 @@
-**[简体中文](Home_zh_CN) [正體中文](Home_zh_TW) [Deutsch](Home_de_DE) [English](/hltj/wxMEdit/wiki) [Español](Home_es)**
+<!-- vim: set ambw=double: -->
+<!-- order by Language Name in English -->
+**[简体中文](Home_zh_CN) [正體中文](Home_zh_TW) [English](/hltj/wxMEdit/wiki) [Deutsch](Home_de_DE) 日本語 [Español](Home_es)**
 ## wxMEdit
   * wxMEdit は C++ & wxWidgets によって開発されたクロスプラットフォーム対応の テキスト/バイナリエディタ です 。
   * wxMEdit は 現在開発が停止している [MadEdit](http://sourceforge.net/projects/madedit/) の改良版です。

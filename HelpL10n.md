@@ -1,3 +1,4 @@
+<!-- vim: set ambw=single: -->
 ## Add/Update Translation
 
 If you wish to help translation, please send a e-mail to tell me (JiaYanwei \<wxmedit@gmail.com>) the target language.

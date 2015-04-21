@@ -1,5 +1,6 @@
-<!-- vim: set ambw=single: -->
-**[简体中文](Credits_zh_CN) [正體中文](Credits_zh_TW) [Deutsch](Credits_de_DE) [English](Credits) [Español](Credits_es) [polski](Credits_pl_PL)**
+<!-- vim: set ambw=double: -->
+<!-- order by Language Name in English -->
+**[简体中文](Credits_zh_CN) [正體中文](Credits_zh_TW) [English](Credits) [Deutsch](Credits_de_DE) 日本語 [Polski](Credits_pl_PL) [Español](Credits_es)**
 
 |                   |                                       |
 |-------------------|---------------------------------------|

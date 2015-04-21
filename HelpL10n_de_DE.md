@@ -1,3 +1,4 @@
+<!-- vim: set ambw=single: -->
 ## Übersetzung hinzufügen/aktualisieren
 
 Wenn Sie bei der Übersetzung helfen wollen, senden Sie mir bitte eine E-Mail mit der Angabe der Zielsprache (JiaYanwei \<wxmedit@gmail.com>).

@@ -1,4 +1,6 @@
-**[简体中文](Downloads_zh_CN) [Deutsch](Downloads_de_DE) [English](Downloads) [Español](Downloads_es) [日本語](Downloads_ja_JP)**
+<!-- vim: set ambw=double: -->
+<!-- order by Language Name in English -->
+**[简体中文](Downloads_zh_CN) 正體中文 [English](Downloads) [Deutsch](Downloads_de_DE) [日本語](Downloads_ja_JP) [Español](Downloads_es)**
 # 下載
 ## 預發佈版
 **最新的預發佈版：2.9.9.3。**
